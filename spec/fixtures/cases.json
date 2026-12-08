@@ -1,0 +1,627 @@
+{
+  "schema_version": "1",
+  "description": "Synthetic structural fixtures. Domain expectations are declared, never executed by this checker.",
+  "cases": [
+    {
+      "id": "FIX-001",
+      "name": "Create a synthetic task",
+      "requirements": [
+        "API-001",
+        "API-002",
+        "API-015"
+      ],
+      "expected_schema": "valid",
+      "expected_domain": "not-evaluated",
+      "command": {
+        "schema_version": "1",
+        "command_id": "00000000-0000-4000-8000-000000000001",
+        "idempotency_key": "00000000-0000-4000-8000-000000000101",
+        "operation": "task.create",
+        "target": {
+          "kind": "task",
+          "id": "00000000-0000-4000-8000-000000000201"
+        },
+        "precondition": {
+          "kind": "absent"
+        },
+        "payload": {
+          "title": "Write the project outline"
+        }
+      }
+    },
+    {
+      "id": "FIX-002",
+      "name": "Complete a task at its expected revision",
+      "requirements": [
+        "API-001",
+        "API-002",
+        "API-015"
+      ],
+      "expected_schema": "valid",
+      "expected_domain": "not-evaluated",
+      "command": {
+        "schema_version": "1",
+        "command_id": "00000000-0000-4000-8000-000000000002",
+        "idempotency_key": "00000000-0000-4000-8000-000000000102",
+        "operation": "task.complete",
+        "target": {
+          "kind": "task",
+          "id": "00000000-0000-4000-8000-000000000202"
+        },
+        "precondition": {
+          "kind": "revision",
+          "revision": 3
+        },
+        "payload": {}
+      }
+    },
+    {
+      "id": "FIX-003",
+      "name": "Start focus without check-ins",
+      "requirements": [
+        "API-001",
+        "API-002",
+        "API-015"
+      ],
+      "expected_schema": "valid",
+      "expected_domain": "not-evaluated",
+      "command": {
+        "schema_version": "1",
+        "command_id": "00000000-0000-4000-8000-000000000003",
+        "idempotency_key": "00000000-0000-4000-8000-000000000103",
+        "operation": "focus.start",
+        "target": {
+          "kind": "focus_session",
+          "id": "00000000-0000-4000-8000-000000000203"
+        },
+        "precondition": {
+          "kind": "absent"
+        },
+        "payload": {
+          "duration_seconds": 3600,
+          "cue_offsets_seconds": []
+        }
+      }
+    },
+    {
+      "id": "FIX-004",
+      "name": "Start focus with finite chosen boundaries",
+      "requirements": [
+        "API-001",
+        "API-002",
+        "API-015"
+      ],
+      "expected_schema": "valid",
+      "expected_domain": "not-evaluated",
+      "command": {
+        "schema_version": "1",
+        "command_id": "00000000-0000-4000-8000-000000000004",
+        "idempotency_key": "00000000-0000-4000-8000-000000000104",
+        "operation": "focus.start",
+        "target": {
+          "kind": "focus_session",
+          "id": "00000000-0000-4000-8000-000000000204"
+        },
+        "precondition": {
+          "kind": "absent"
+        },
+        "payload": {
+          "duration_seconds": 3600,
+          "cue_offsets_seconds": [
+            1800,
+            3600
+          ]
+        }
+      }
+    },
+    {
+      "id": "FIX-005",
+      "name": "Stop a focus session at its expected revision",
+      "requirements": [
+        "API-001",
+        "API-002",
+        "API-015"
+      ],
+      "expected_schema": "valid",
+      "expected_domain": "not-evaluated",
+      "command": {
+        "schema_version": "1",
+        "command_id": "00000000-0000-4000-8000-000000000005",
+        "idempotency_key": "00000000-0000-4000-8000-000000000105",
+        "operation": "focus.stop",
+        "target": {
+          "kind": "focus_session",
+          "id": "00000000-0000-4000-8000-000000000205"
+        },
+        "precondition": {
+          "kind": "revision",
+          "revision": 3
+        },
+        "payload": {}
+      }
+    },
+    {
+      "id": "FIX-006",
+      "name": "Reject an operation outside the proof schema",
+      "requirements": [
+        "API-001",
+        "API-002",
+        "API-015"
+      ],
+      "expected_schema": "invalid",
+      "expected_domain": "not-evaluated",
+      "command": {
+        "schema_version": "1",
+        "command_id": "00000000-0000-4000-8000-000000000001",
+        "idempotency_key": "00000000-0000-4000-8000-000000000101",
+        "operation": "calendar.move_everything",
+        "target": {
+          "kind": "task",
+          "id": "00000000-0000-4000-8000-000000000201"
+        },
+        "precondition": {
+          "kind": "absent"
+        },
+        "payload": {
+          "title": "Write the project outline"
+        }
+      },
+      "expected_keyword": "enum"
+    },
+    {
+      "id": "FIX-007",
+      "name": "Require an explicit creation or revision precondition",
+      "requirements": [
+        "API-001",
+        "API-002",
+        "API-015"
+      ],
+      "expected_schema": "invalid",
+      "expected_domain": "not-evaluated",
+      "command": {
+        "schema_version": "1",
+        "command_id": "00000000-0000-4000-8000-000000000001",
+        "idempotency_key": "00000000-0000-4000-8000-000000000101",
+        "operation": "task.create",
+        "target": {
+          "kind": "task",
+          "id": "00000000-0000-4000-8000-000000000201"
+        },
+        "payload": {
+          "title": "Write the project outline"
+        }
+      },
+      "expected_keyword": "required"
+    },
+    {
+      "id": "FIX-008",
+      "name": "Reject caller-asserted authority",
+      "requirements": [
+        "API-001",
+        "API-002",
+        "API-015"
+      ],
+      "expected_schema": "invalid",
+      "expected_domain": "not-evaluated",
+      "command": {
+        "schema_version": "1",
+        "command_id": "00000000-0000-4000-8000-000000000001",
+        "idempotency_key": "00000000-0000-4000-8000-000000000101",
+        "operation": "task.create",
+        "target": {
+          "kind": "task",
+          "id": "00000000-0000-4000-8000-000000000201"
+        },
+        "precondition": {
+          "kind": "absent"
+        },
+        "payload": {
+          "title": "Write the project outline"
+        },
+        "actor": {
+          "role": "administrator"
+        }
+      },
+      "expected_keyword": "additionalProperties"
+    },
+    {
+      "id": "FIX-009",
+      "name": "Reject mismatched target kind",
+      "requirements": [
+        "API-001",
+        "API-002",
+        "API-015"
+      ],
+      "expected_schema": "invalid",
+      "expected_domain": "not-evaluated",
+      "command": {
+        "schema_version": "1",
+        "command_id": "00000000-0000-4000-8000-000000000001",
+        "idempotency_key": "00000000-0000-4000-8000-000000000101",
+        "operation": "task.create",
+        "target": {
+          "kind": "focus_session",
+          "id": "00000000-0000-4000-8000-000000000201"
+        },
+        "precondition": {
+          "kind": "absent"
+        },
+        "payload": {
+          "title": "Write the project outline"
+        }
+      },
+      "expected_keyword": "const"
+    },
+    {
+      "id": "FIX-010",
+      "name": "Reject negative revision",
+      "requirements": [
+        "API-001",
+        "API-002",
+        "API-015"
+      ],
+      "expected_schema": "invalid",
+      "expected_domain": "not-evaluated",
+      "command": {
+        "schema_version": "1",
+        "command_id": "00000000-0000-4000-8000-000000000006",
+        "idempotency_key": "00000000-0000-4000-8000-000000000106",
+        "operation": "task.complete",
+        "target": {
+          "kind": "task",
+          "id": "00000000-0000-4000-8000-000000000206"
+        },
+        "precondition": {
+          "kind": "revision",
+          "revision": -1
+        },
+        "payload": {}
+      },
+      "expected_keyword": "minimum"
+    },
+    {
+      "id": "FIX-011",
+      "name": "Reject an unsafe JSON revision integer",
+      "requirements": [
+        "API-001",
+        "API-002",
+        "API-015"
+      ],
+      "expected_schema": "invalid",
+      "expected_domain": "not-evaluated",
+      "command": {
+        "schema_version": "1",
+        "command_id": "00000000-0000-4000-8000-000000000007",
+        "idempotency_key": "00000000-0000-4000-8000-000000000107",
+        "operation": "task.complete",
+        "target": {
+          "kind": "task",
+          "id": "00000000-0000-4000-8000-000000000207"
+        },
+        "precondition": {
+          "kind": "revision",
+          "revision": 9007199254740992
+        },
+        "payload": {}
+      },
+      "expected_keyword": "maximum"
+    },
+    {
+      "id": "FIX-012",
+      "name": "Reject an all-whitespace title",
+      "requirements": [
+        "API-001",
+        "API-002",
+        "API-015"
+      ],
+      "expected_schema": "invalid",
+      "expected_domain": "not-evaluated",
+      "command": {
+        "schema_version": "1",
+        "command_id": "00000000-0000-4000-8000-000000000001",
+        "idempotency_key": "00000000-0000-4000-8000-000000000101",
+        "operation": "task.create",
+        "target": {
+          "kind": "task",
+          "id": "00000000-0000-4000-8000-000000000201"
+        },
+        "precondition": {
+          "kind": "absent"
+        },
+        "payload": {
+          "title": " \t "
+        }
+      },
+      "expected_keyword": "pattern"
+    },
+    {
+      "id": "FIX-013",
+      "name": "Reject duplicate cue offsets",
+      "requirements": [
+        "API-001",
+        "API-002",
+        "API-015"
+      ],
+      "expected_schema": "invalid",
+      "expected_domain": "not-evaluated",
+      "command": {
+        "schema_version": "1",
+        "command_id": "00000000-0000-4000-8000-000000000008",
+        "idempotency_key": "00000000-0000-4000-8000-000000000108",
+        "operation": "focus.start",
+        "target": {
+          "kind": "focus_session",
+          "id": "00000000-0000-4000-8000-000000000208"
+        },
+        "precondition": {
+          "kind": "absent"
+        },
+        "payload": {
+          "duration_seconds": 3600,
+          "cue_offsets_seconds": [
+            1800,
+            1800
+          ]
+        }
+      },
+      "expected_keyword": "uniqueItems"
+    },
+    {
+      "id": "FIX-014",
+      "name": "Reject zero session duration",
+      "requirements": [
+        "API-001",
+        "API-002",
+        "API-015"
+      ],
+      "expected_schema": "invalid",
+      "expected_domain": "not-evaluated",
+      "command": {
+        "schema_version": "1",
+        "command_id": "00000000-0000-4000-8000-000000000009",
+        "idempotency_key": "00000000-0000-4000-8000-000000000109",
+        "operation": "focus.start",
+        "target": {
+          "kind": "focus_session",
+          "id": "00000000-0000-4000-8000-000000000209"
+        },
+        "precondition": {
+          "kind": "absent"
+        },
+        "payload": {
+          "duration_seconds": 0,
+          "cue_offsets_seconds": []
+        }
+      },
+      "expected_keyword": "minimum"
+    },
+    {
+      "id": "FIX-015",
+      "name": "Reject undeclared monitoring payload",
+      "requirements": [
+        "API-001",
+        "API-002",
+        "API-015"
+      ],
+      "expected_schema": "invalid",
+      "expected_domain": "not-evaluated",
+      "command": {
+        "schema_version": "1",
+        "command_id": "00000000-0000-4000-8000-000000000010",
+        "idempotency_key": "00000000-0000-4000-8000-000000000110",
+        "operation": "focus.start",
+        "target": {
+          "kind": "focus_session",
+          "id": "00000000-0000-4000-8000-000000000210"
+        },
+        "precondition": {
+          "kind": "absent"
+        },
+        "payload": {
+          "duration_seconds": 3600,
+          "cue_offsets_seconds": [],
+          "watch_screen": true
+        }
+      },
+      "expected_keyword": "additionalProperties"
+    },
+    {
+      "id": "FIX-016",
+      "name": "Structural pass still needs cue-within-duration domain rejection",
+      "requirements": [
+        "API-001",
+        "API-002",
+        "API-015"
+      ],
+      "expected_schema": "valid",
+      "expected_domain": "reject",
+      "command": {
+        "schema_version": "1",
+        "command_id": "00000000-0000-4000-8000-000000000011",
+        "idempotency_key": "00000000-0000-4000-8000-000000000111",
+        "operation": "focus.start",
+        "target": {
+          "kind": "focus_session",
+          "id": "00000000-0000-4000-8000-000000000211"
+        },
+        "precondition": {
+          "kind": "absent"
+        },
+        "payload": {
+          "duration_seconds": 600,
+          "cue_offsets_seconds": [
+            900
+          ]
+        }
+      }
+    },
+    {
+      "id": "FIX-017",
+      "name": "Structural pass still needs ordered-cue domain rejection",
+      "requirements": [
+        "API-001",
+        "API-002",
+        "API-015"
+      ],
+      "expected_schema": "valid",
+      "expected_domain": "reject",
+      "command": {
+        "schema_version": "1",
+        "command_id": "00000000-0000-4000-8000-000000000012",
+        "idempotency_key": "00000000-0000-4000-8000-000000000112",
+        "operation": "focus.start",
+        "target": {
+          "kind": "focus_session",
+          "id": "00000000-0000-4000-8000-000000000212"
+        },
+        "precondition": {
+          "kind": "absent"
+        },
+        "payload": {
+          "duration_seconds": 3600,
+          "cue_offsets_seconds": [
+            1800,
+            900
+          ]
+        }
+      }
+    },
+    {
+      "id": "FIX-018",
+      "name": "Enforce UUID format checking",
+      "requirements": [
+        "API-001",
+        "API-002",
+        "API-015"
+      ],
+      "expected_schema": "invalid",
+      "expected_domain": "not-evaluated",
+      "command": {
+        "schema_version": "1",
+        "command_id": "not-a-uuid",
+        "idempotency_key": "00000000-0000-4000-8000-000000000101",
+        "operation": "task.create",
+        "target": {
+          "kind": "task",
+          "id": "00000000-0000-4000-8000-000000000201"
+        },
+        "precondition": {
+          "kind": "absent"
+        },
+        "payload": {
+          "title": "Write the project outline"
+        }
+      },
+      "expected_keyword": "format"
+    },
+    {
+      "id": "FIX-019",
+      "name": "A stop is a revisioned mutation",
+      "requirements": [
+        "API-001",
+        "API-002",
+        "API-015"
+      ],
+      "expected_schema": "invalid",
+      "expected_domain": "not-evaluated",
+      "command": {
+        "schema_version": "1",
+        "command_id": "00000000-0000-4000-8000-000000000013",
+        "idempotency_key": "00000000-0000-4000-8000-000000000113",
+        "operation": "focus.stop",
+        "target": {
+          "kind": "focus_session",
+          "id": "00000000-0000-4000-8000-000000000213"
+        },
+        "precondition": {
+          "kind": "absent"
+        },
+        "payload": {}
+      },
+      "expected_keyword": "required"
+    },
+    {
+      "id": "FIX-020",
+      "name": "Reject a non-text task title",
+      "requirements": [
+        "API-001",
+        "API-002",
+        "API-015"
+      ],
+      "expected_schema": "invalid",
+      "expected_domain": "not-evaluated",
+      "command": {
+        "schema_version": "1",
+        "command_id": "00000000-0000-4000-8000-000000000001",
+        "idempotency_key": "00000000-0000-4000-8000-000000000101",
+        "operation": "task.create",
+        "target": {
+          "kind": "task",
+          "id": "00000000-0000-4000-8000-000000000201"
+        },
+        "precondition": {
+          "kind": "absent"
+        },
+        "payload": {
+          "title": 12
+        }
+      },
+      "expected_keyword": "type"
+    },
+    {
+      "id": "FIX-021",
+      "name": "Reject Unicode White_Space-only title",
+      "requirements": [
+        "API-001",
+        "API-002",
+        "API-015"
+      ],
+      "expected_schema": "invalid",
+      "expected_domain": "not-evaluated",
+      "command": {
+        "schema_version": "1",
+        "command_id": "00000000-0000-4000-8000-000000000001",
+        "idempotency_key": "00000000-0000-4000-8000-000000000101",
+        "operation": "task.create",
+        "target": {
+          "kind": "task",
+          "id": "00000000-0000-4000-8000-000000000201"
+        },
+        "precondition": {
+          "kind": "absent"
+        },
+        "payload": {
+          "title": " 　"
+        }
+      },
+      "expected_keyword": "pattern"
+    },
+    {
+      "id": "FIX-022",
+      "name": "Preserve a non-ASCII synthetic title",
+      "requirements": [
+        "API-001",
+        "API-002",
+        "API-015"
+      ],
+      "expected_schema": "valid",
+      "expected_domain": "not-evaluated",
+      "command": {
+        "schema_version": "1",
+        "command_id": "00000000-0000-4000-8000-000000000001",
+        "idempotency_key": "00000000-0000-4000-8000-000000000101",
+        "operation": "task.create",
+        "target": {
+          "kind": "task",
+          "id": "00000000-0000-4000-8000-000000000201"
+        },
+        "precondition": {
+          "kind": "absent"
+        },
+        "payload": {
+          "title": "회의 준비"
+        }
+      }
+    }
+  ]
+}

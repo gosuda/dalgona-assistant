@@ -1,0 +1,2198 @@
+{
+  "schema_version": "1",
+  "description": "Generated from explicit normative acceptance tables. No runtime evidence.",
+  "requirements": [
+    {
+      "id": "API-001",
+      "source": "docs/spec/protocol.md",
+      "acceptance_cases": [
+        "API-A01"
+      ],
+      "runtime_status": "not-run"
+    },
+    {
+      "id": "API-002",
+      "source": "docs/spec/protocol.md",
+      "acceptance_cases": [
+        "API-A01"
+      ],
+      "runtime_status": "not-run"
+    },
+    {
+      "id": "API-003",
+      "source": "docs/spec/protocol.md",
+      "acceptance_cases": [
+        "API-A02"
+      ],
+      "runtime_status": "not-run"
+    },
+    {
+      "id": "API-004",
+      "source": "docs/spec/protocol.md",
+      "acceptance_cases": [
+        "API-A03"
+      ],
+      "runtime_status": "not-run"
+    },
+    {
+      "id": "API-005",
+      "source": "docs/spec/protocol.md",
+      "acceptance_cases": [
+        "API-A02",
+        "API-A04"
+      ],
+      "runtime_status": "not-run"
+    },
+    {
+      "id": "API-006",
+      "source": "docs/spec/protocol.md",
+      "acceptance_cases": [
+        "API-A04"
+      ],
+      "runtime_status": "not-run"
+    },
+    {
+      "id": "API-007",
+      "source": "docs/spec/protocol.md",
+      "acceptance_cases": [
+        "API-A04"
+      ],
+      "runtime_status": "not-run"
+    },
+    {
+      "id": "API-008",
+      "source": "docs/spec/protocol.md",
+      "acceptance_cases": [
+        "API-A05"
+      ],
+      "runtime_status": "not-run"
+    },
+    {
+      "id": "API-009",
+      "source": "docs/spec/protocol.md",
+      "acceptance_cases": [
+        "API-A05",
+        "API-A06"
+      ],
+      "runtime_status": "not-run"
+    },
+    {
+      "id": "API-010",
+      "source": "docs/spec/protocol.md",
+      "acceptance_cases": [
+        "API-A06"
+      ],
+      "runtime_status": "not-run"
+    },
+    {
+      "id": "API-011",
+      "source": "docs/spec/protocol.md",
+      "acceptance_cases": [
+        "API-A03",
+        "API-A08"
+      ],
+      "runtime_status": "not-run"
+    },
+    {
+      "id": "API-012",
+      "source": "docs/spec/protocol.md",
+      "acceptance_cases": [
+        "API-A07"
+      ],
+      "runtime_status": "not-run"
+    },
+    {
+      "id": "API-013",
+      "source": "docs/spec/protocol.md",
+      "acceptance_cases": [
+        "API-A07"
+      ],
+      "runtime_status": "not-run"
+    },
+    {
+      "id": "API-014",
+      "source": "docs/spec/protocol.md",
+      "acceptance_cases": [
+        "API-A07"
+      ],
+      "runtime_status": "not-run"
+    },
+    {
+      "id": "API-015",
+      "source": "docs/spec/protocol.md",
+      "acceptance_cases": [
+        "API-A01",
+        "API-A08"
+      ],
+      "runtime_status": "not-run"
+    },
+    {
+      "id": "API-016",
+      "source": "docs/spec/protocol.md",
+      "acceptance_cases": [
+        "API-A08"
+      ],
+      "runtime_status": "not-run"
+    },
+    {
+      "id": "ARC-001",
+      "source": "docs/spec/architecture.md",
+      "acceptance_cases": [
+        "ARC-A01"
+      ],
+      "runtime_status": "not-run"
+    },
+    {
+      "id": "ARC-002",
+      "source": "docs/spec/architecture.md",
+      "acceptance_cases": [
+        "ARC-A02"
+      ],
+      "runtime_status": "not-run"
+    },
+    {
+      "id": "ARC-003",
+      "source": "docs/spec/architecture.md",
+      "acceptance_cases": [
+        "ARC-A03"
+      ],
+      "runtime_status": "not-run"
+    },
+    {
+      "id": "ARC-004",
+      "source": "docs/spec/architecture.md",
+      "acceptance_cases": [
+        "ARC-A01",
+        "ARC-A07"
+      ],
+      "runtime_status": "not-run"
+    },
+    {
+      "id": "ARC-005",
+      "source": "docs/spec/architecture.md",
+      "acceptance_cases": [
+        "ARC-A03"
+      ],
+      "runtime_status": "not-run"
+    },
+    {
+      "id": "ARC-006",
+      "source": "docs/spec/architecture.md",
+      "acceptance_cases": [
+        "ARC-A04"
+      ],
+      "runtime_status": "not-run"
+    },
+    {
+      "id": "ARC-007",
+      "source": "docs/spec/architecture.md",
+      "acceptance_cases": [
+        "ARC-A04"
+      ],
+      "runtime_status": "not-run"
+    },
+    {
+      "id": "ARC-008",
+      "source": "docs/spec/architecture.md",
+      "acceptance_cases": [
+        "ARC-A05"
+      ],
+      "runtime_status": "not-run"
+    },
+    {
+      "id": "ARC-009",
+      "source": "docs/spec/architecture.md",
+      "acceptance_cases": [
+        "ARC-A06"
+      ],
+      "runtime_status": "not-run"
+    },
+    {
+      "id": "ARC-010",
+      "source": "docs/spec/architecture.md",
+      "acceptance_cases": [
+        "ARC-A06"
+      ],
+      "runtime_status": "not-run"
+    },
+    {
+      "id": "ARC-011",
+      "source": "docs/spec/architecture.md",
+      "acceptance_cases": [
+        "ARC-A07"
+      ],
+      "runtime_status": "not-run"
+    },
+    {
+      "id": "CAL-001",
+      "source": "docs/spec/calendar.md",
+      "acceptance_cases": [
+        "CAL-A01"
+      ],
+      "runtime_status": "not-run"
+    },
+    {
+      "id": "CAL-002",
+      "source": "docs/spec/calendar.md",
+      "acceptance_cases": [
+        "CAL-A02"
+      ],
+      "runtime_status": "not-run"
+    },
+    {
+      "id": "CAL-003",
+      "source": "docs/spec/calendar.md",
+      "acceptance_cases": [
+        "CAL-A02"
+      ],
+      "runtime_status": "not-run"
+    },
+    {
+      "id": "CAL-004",
+      "source": "docs/spec/calendar.md",
+      "acceptance_cases": [
+        "CAL-A03"
+      ],
+      "runtime_status": "not-run"
+    },
+    {
+      "id": "CAL-005",
+      "source": "docs/spec/calendar.md",
+      "acceptance_cases": [
+        "CAL-A03"
+      ],
+      "runtime_status": "not-run"
+    },
+    {
+      "id": "CAL-006",
+      "source": "docs/spec/calendar.md",
+      "acceptance_cases": [
+        "CAL-A04"
+      ],
+      "runtime_status": "not-run"
+    },
+    {
+      "id": "CAL-007",
+      "source": "docs/spec/calendar.md",
+      "acceptance_cases": [
+        "CAL-A01"
+      ],
+      "runtime_status": "not-run"
+    },
+    {
+      "id": "CAL-008",
+      "source": "docs/spec/calendar.md",
+      "acceptance_cases": [
+        "CAL-A01"
+      ],
+      "runtime_status": "not-run"
+    },
+    {
+      "id": "CAL-009",
+      "source": "docs/spec/calendar.md",
+      "acceptance_cases": [
+        "CAL-A05"
+      ],
+      "runtime_status": "not-run"
+    },
+    {
+      "id": "CAL-010",
+      "source": "docs/spec/calendar.md",
+      "acceptance_cases": [
+        "CAL-A05"
+      ],
+      "runtime_status": "not-run"
+    },
+    {
+      "id": "CAL-011",
+      "source": "docs/spec/calendar.md",
+      "acceptance_cases": [
+        "CAL-A06"
+      ],
+      "runtime_status": "not-run"
+    },
+    {
+      "id": "CAL-012",
+      "source": "docs/spec/calendar.md",
+      "acceptance_cases": [
+        "CAL-A06",
+        "CAL-A07"
+      ],
+      "runtime_status": "not-run"
+    },
+    {
+      "id": "CAL-013",
+      "source": "docs/spec/calendar.md",
+      "acceptance_cases": [
+        "CAL-A07"
+      ],
+      "runtime_status": "not-run"
+    },
+    {
+      "id": "CAL-014",
+      "source": "docs/spec/calendar.md",
+      "acceptance_cases": [
+        "CAL-A08"
+      ],
+      "runtime_status": "not-run"
+    },
+    {
+      "id": "CAL-015",
+      "source": "docs/spec/calendar.md",
+      "acceptance_cases": [
+        "CAL-A09"
+      ],
+      "runtime_status": "not-run"
+    },
+    {
+      "id": "CAL-016",
+      "source": "docs/spec/calendar.md",
+      "acceptance_cases": [
+        "CAL-A10"
+      ],
+      "runtime_status": "not-run"
+    },
+    {
+      "id": "CAL-017",
+      "source": "docs/spec/calendar.md",
+      "acceptance_cases": [
+        "CAL-A11"
+      ],
+      "runtime_status": "not-run"
+    },
+    {
+      "id": "CAL-018",
+      "source": "docs/spec/calendar.md",
+      "acceptance_cases": [
+        "CAL-A11"
+      ],
+      "runtime_status": "not-run"
+    },
+    {
+      "id": "DAL-001",
+      "source": "docs/spec/dalgona-integration.md",
+      "acceptance_cases": [
+        "DAL-A01"
+      ],
+      "runtime_status": "not-run"
+    },
+    {
+      "id": "DAL-002",
+      "source": "docs/spec/dalgona-integration.md",
+      "acceptance_cases": [
+        "DAL-A02"
+      ],
+      "runtime_status": "not-run"
+    },
+    {
+      "id": "DAL-003",
+      "source": "docs/spec/dalgona-integration.md",
+      "acceptance_cases": [
+        "DAL-A02",
+        "DAL-A03"
+      ],
+      "runtime_status": "not-run"
+    },
+    {
+      "id": "DAL-004",
+      "source": "docs/spec/dalgona-integration.md",
+      "acceptance_cases": [
+        "DAL-A03",
+        "DAL-A04"
+      ],
+      "runtime_status": "not-run"
+    },
+    {
+      "id": "DAL-005",
+      "source": "docs/spec/dalgona-integration.md",
+      "acceptance_cases": [
+        "DAL-A04",
+        "DAL-A05"
+      ],
+      "runtime_status": "not-run"
+    },
+    {
+      "id": "DAL-006",
+      "source": "docs/spec/dalgona-integration.md",
+      "acceptance_cases": [
+        "DAL-A06"
+      ],
+      "runtime_status": "not-run"
+    },
+    {
+      "id": "DAL-007",
+      "source": "docs/spec/dalgona-integration.md",
+      "acceptance_cases": [
+        "DAL-A07"
+      ],
+      "runtime_status": "not-run"
+    },
+    {
+      "id": "DAL-008",
+      "source": "docs/spec/dalgona-integration.md",
+      "acceptance_cases": [
+        "DAL-A08"
+      ],
+      "runtime_status": "not-run"
+    },
+    {
+      "id": "DAL-009",
+      "source": "docs/spec/dalgona-integration.md",
+      "acceptance_cases": [
+        "DAL-A09"
+      ],
+      "runtime_status": "not-run"
+    },
+    {
+      "id": "DAL-010",
+      "source": "docs/spec/dalgona-integration.md",
+      "acceptance_cases": [
+        "DAL-A10"
+      ],
+      "runtime_status": "not-run"
+    },
+    {
+      "id": "DOM-001",
+      "source": "docs/spec/domain.md",
+      "acceptance_cases": [
+        "DOM-A01"
+      ],
+      "runtime_status": "not-run"
+    },
+    {
+      "id": "DOM-002",
+      "source": "docs/spec/domain.md",
+      "acceptance_cases": [
+        "DOM-A01"
+      ],
+      "runtime_status": "not-run"
+    },
+    {
+      "id": "DOM-003",
+      "source": "docs/spec/domain.md",
+      "acceptance_cases": [
+        "DOM-A02"
+      ],
+      "runtime_status": "not-run"
+    },
+    {
+      "id": "DOM-004",
+      "source": "docs/spec/domain.md",
+      "acceptance_cases": [
+        "DOM-A02"
+      ],
+      "runtime_status": "not-run"
+    },
+    {
+      "id": "DOM-005",
+      "source": "docs/spec/domain.md",
+      "acceptance_cases": [
+        "DOM-A03"
+      ],
+      "runtime_status": "not-run"
+    },
+    {
+      "id": "DOM-006",
+      "source": "docs/spec/domain.md",
+      "acceptance_cases": [
+        "DOM-A04"
+      ],
+      "runtime_status": "not-run"
+    },
+    {
+      "id": "DOM-007",
+      "source": "docs/spec/domain.md",
+      "acceptance_cases": [
+        "DOM-A04"
+      ],
+      "runtime_status": "not-run"
+    },
+    {
+      "id": "DOM-008",
+      "source": "docs/spec/domain.md",
+      "acceptance_cases": [
+        "DOM-A05"
+      ],
+      "runtime_status": "not-run"
+    },
+    {
+      "id": "DOM-009",
+      "source": "docs/spec/domain.md",
+      "acceptance_cases": [
+        "DOM-A05"
+      ],
+      "runtime_status": "not-run"
+    },
+    {
+      "id": "DOM-010",
+      "source": "docs/spec/domain.md",
+      "acceptance_cases": [
+        "DOM-A06"
+      ],
+      "runtime_status": "not-run"
+    },
+    {
+      "id": "DOM-011",
+      "source": "docs/spec/domain.md",
+      "acceptance_cases": [
+        "DOM-A07"
+      ],
+      "runtime_status": "not-run"
+    },
+    {
+      "id": "DOM-012",
+      "source": "docs/spec/domain.md",
+      "acceptance_cases": [
+        "DOM-A06"
+      ],
+      "runtime_status": "not-run"
+    },
+    {
+      "id": "DOM-013",
+      "source": "docs/spec/domain.md",
+      "acceptance_cases": [
+        "DOM-A08"
+      ],
+      "runtime_status": "not-run"
+    },
+    {
+      "id": "DOM-014",
+      "source": "docs/spec/domain.md",
+      "acceptance_cases": [
+        "DOM-A09"
+      ],
+      "runtime_status": "not-run"
+    },
+    {
+      "id": "DOM-015",
+      "source": "docs/spec/domain.md",
+      "acceptance_cases": [
+        "DOM-A10"
+      ],
+      "runtime_status": "not-run"
+    },
+    {
+      "id": "DOM-016",
+      "source": "docs/spec/domain.md",
+      "acceptance_cases": [
+        "DOM-A09",
+        "DOM-A10"
+      ],
+      "runtime_status": "not-run"
+    },
+    {
+      "id": "MND-001",
+      "source": "docs/spec/mindful.md",
+      "acceptance_cases": [
+        "MND-A01"
+      ],
+      "runtime_status": "not-run"
+    },
+    {
+      "id": "MND-002",
+      "source": "docs/spec/mindful.md",
+      "acceptance_cases": [
+        "MND-A01"
+      ],
+      "runtime_status": "not-run"
+    },
+    {
+      "id": "MND-003",
+      "source": "docs/spec/mindful.md",
+      "acceptance_cases": [
+        "MND-A02"
+      ],
+      "runtime_status": "not-run"
+    },
+    {
+      "id": "MND-004",
+      "source": "docs/spec/mindful.md",
+      "acceptance_cases": [
+        "MND-A02",
+        "MND-A03"
+      ],
+      "runtime_status": "not-run"
+    },
+    {
+      "id": "MND-005",
+      "source": "docs/spec/mindful.md",
+      "acceptance_cases": [
+        "MND-A04"
+      ],
+      "runtime_status": "not-run"
+    },
+    {
+      "id": "MND-006",
+      "source": "docs/spec/mindful.md",
+      "acceptance_cases": [
+        "MND-A05"
+      ],
+      "runtime_status": "not-run"
+    },
+    {
+      "id": "MND-007",
+      "source": "docs/spec/mindful.md",
+      "acceptance_cases": [
+        "MND-A04",
+        "MND-A06"
+      ],
+      "runtime_status": "not-run"
+    },
+    {
+      "id": "MND-008",
+      "source": "docs/spec/mindful.md",
+      "acceptance_cases": [
+        "MND-A05",
+        "MND-A07"
+      ],
+      "runtime_status": "not-run"
+    },
+    {
+      "id": "MND-009",
+      "source": "docs/spec/mindful.md",
+      "acceptance_cases": [
+        "MND-A08"
+      ],
+      "runtime_status": "not-run"
+    },
+    {
+      "id": "MND-010",
+      "source": "docs/spec/mindful.md",
+      "acceptance_cases": [
+        "MND-A07"
+      ],
+      "runtime_status": "not-run"
+    },
+    {
+      "id": "MND-011",
+      "source": "docs/spec/mindful.md",
+      "acceptance_cases": [
+        "MND-A09"
+      ],
+      "runtime_status": "not-run"
+    },
+    {
+      "id": "MND-012",
+      "source": "docs/spec/mindful.md",
+      "acceptance_cases": [
+        "MND-A03",
+        "MND-A10"
+      ],
+      "runtime_status": "not-run"
+    },
+    {
+      "id": "MND-013",
+      "source": "docs/spec/mindful.md",
+      "acceptance_cases": [
+        "MND-A10"
+      ],
+      "runtime_status": "not-run"
+    },
+    {
+      "id": "MND-014",
+      "source": "docs/spec/mindful.md",
+      "acceptance_cases": [
+        "MND-A06",
+        "MND-A11"
+      ],
+      "runtime_status": "not-run"
+    },
+    {
+      "id": "MND-015",
+      "source": "docs/spec/mindful.md",
+      "acceptance_cases": [
+        "MND-A12"
+      ],
+      "runtime_status": "not-run"
+    },
+    {
+      "id": "MND-016",
+      "source": "docs/spec/mindful.md",
+      "acceptance_cases": [
+        "MND-A13"
+      ],
+      "runtime_status": "not-run"
+    },
+    {
+      "id": "MND-017",
+      "source": "docs/spec/mindful.md",
+      "acceptance_cases": [
+        "MND-A11",
+        "MND-A13"
+      ],
+      "runtime_status": "not-run"
+    },
+    {
+      "id": "MND-018",
+      "source": "docs/spec/mindful.md",
+      "acceptance_cases": [
+        "MND-A14"
+      ],
+      "runtime_status": "not-run"
+    },
+    {
+      "id": "NOT-001",
+      "source": "docs/spec/notifications.md",
+      "acceptance_cases": [
+        "NOT-A01"
+      ],
+      "runtime_status": "not-run"
+    },
+    {
+      "id": "NOT-002",
+      "source": "docs/spec/notifications.md",
+      "acceptance_cases": [
+        "NOT-A01"
+      ],
+      "runtime_status": "not-run"
+    },
+    {
+      "id": "NOT-003",
+      "source": "docs/spec/notifications.md",
+      "acceptance_cases": [
+        "NOT-A02"
+      ],
+      "runtime_status": "not-run"
+    },
+    {
+      "id": "NOT-004",
+      "source": "docs/spec/notifications.md",
+      "acceptance_cases": [
+        "NOT-A03"
+      ],
+      "runtime_status": "not-run"
+    },
+    {
+      "id": "NOT-005",
+      "source": "docs/spec/notifications.md",
+      "acceptance_cases": [
+        "NOT-A03"
+      ],
+      "runtime_status": "not-run"
+    },
+    {
+      "id": "NOT-006",
+      "source": "docs/spec/notifications.md",
+      "acceptance_cases": [
+        "NOT-A04"
+      ],
+      "runtime_status": "not-run"
+    },
+    {
+      "id": "NOT-007",
+      "source": "docs/spec/notifications.md",
+      "acceptance_cases": [
+        "NOT-A05"
+      ],
+      "runtime_status": "not-run"
+    },
+    {
+      "id": "NOT-008",
+      "source": "docs/spec/notifications.md",
+      "acceptance_cases": [
+        "NOT-A04"
+      ],
+      "runtime_status": "not-run"
+    },
+    {
+      "id": "NOT-009",
+      "source": "docs/spec/notifications.md",
+      "acceptance_cases": [
+        "NOT-A06"
+      ],
+      "runtime_status": "not-run"
+    },
+    {
+      "id": "NOT-010",
+      "source": "docs/spec/notifications.md",
+      "acceptance_cases": [
+        "NOT-A07"
+      ],
+      "runtime_status": "not-run"
+    },
+    {
+      "id": "NOT-011",
+      "source": "docs/spec/notifications.md",
+      "acceptance_cases": [
+        "NOT-A08"
+      ],
+      "runtime_status": "not-run"
+    },
+    {
+      "id": "NOT-012",
+      "source": "docs/spec/notifications.md",
+      "acceptance_cases": [
+        "NOT-A08"
+      ],
+      "runtime_status": "not-run"
+    },
+    {
+      "id": "NOT-013",
+      "source": "docs/spec/notifications.md",
+      "acceptance_cases": [
+        "NOT-A09"
+      ],
+      "runtime_status": "not-run"
+    },
+    {
+      "id": "NOT-014",
+      "source": "docs/spec/notifications.md",
+      "acceptance_cases": [
+        "NOT-A09",
+        "NOT-A10"
+      ],
+      "runtime_status": "not-run"
+    },
+    {
+      "id": "NOT-015",
+      "source": "docs/spec/notifications.md",
+      "acceptance_cases": [
+        "NOT-A11"
+      ],
+      "runtime_status": "not-run"
+    },
+    {
+      "id": "NOT-016",
+      "source": "docs/spec/notifications.md",
+      "acceptance_cases": [
+        "NOT-A02",
+        "NOT-A11"
+      ],
+      "runtime_status": "not-run"
+    },
+    {
+      "id": "PLG-001",
+      "source": "docs/spec/plugins.md",
+      "acceptance_cases": [
+        "PLG-A01"
+      ],
+      "runtime_status": "not-run"
+    },
+    {
+      "id": "PLG-002",
+      "source": "docs/spec/plugins.md",
+      "acceptance_cases": [
+        "PLG-A01"
+      ],
+      "runtime_status": "not-run"
+    },
+    {
+      "id": "PLG-003",
+      "source": "docs/spec/plugins.md",
+      "acceptance_cases": [
+        "PLG-A02"
+      ],
+      "runtime_status": "not-run"
+    },
+    {
+      "id": "PLG-004",
+      "source": "docs/spec/plugins.md",
+      "acceptance_cases": [
+        "PLG-A02",
+        "PLG-A03"
+      ],
+      "runtime_status": "not-run"
+    },
+    {
+      "id": "PLG-005",
+      "source": "docs/spec/plugins.md",
+      "acceptance_cases": [
+        "PLG-A03",
+        "PLG-A04"
+      ],
+      "runtime_status": "not-run"
+    },
+    {
+      "id": "PLG-006",
+      "source": "docs/spec/plugins.md",
+      "acceptance_cases": [
+        "PLG-A05"
+      ],
+      "runtime_status": "not-run"
+    },
+    {
+      "id": "PLG-007",
+      "source": "docs/spec/plugins.md",
+      "acceptance_cases": [
+        "PLG-A05"
+      ],
+      "runtime_status": "not-run"
+    },
+    {
+      "id": "PLG-008",
+      "source": "docs/spec/plugins.md",
+      "acceptance_cases": [
+        "PLG-A04",
+        "PLG-A05"
+      ],
+      "runtime_status": "not-run"
+    },
+    {
+      "id": "PLG-009",
+      "source": "docs/spec/plugins.md",
+      "acceptance_cases": [
+        "PLG-A06"
+      ],
+      "runtime_status": "not-run"
+    },
+    {
+      "id": "PLG-010",
+      "source": "docs/spec/plugins.md",
+      "acceptance_cases": [
+        "PLG-A07"
+      ],
+      "runtime_status": "not-run"
+    },
+    {
+      "id": "PLG-011",
+      "source": "docs/spec/plugins.md",
+      "acceptance_cases": [
+        "PLG-A08"
+      ],
+      "runtime_status": "not-run"
+    },
+    {
+      "id": "PROD-001",
+      "source": "docs/spec/product.md",
+      "acceptance_cases": [
+        "PROD-A01"
+      ],
+      "runtime_status": "not-run"
+    },
+    {
+      "id": "PROD-002",
+      "source": "docs/spec/product.md",
+      "acceptance_cases": [
+        "PROD-A02"
+      ],
+      "runtime_status": "not-run"
+    },
+    {
+      "id": "PROD-003",
+      "source": "docs/spec/product.md",
+      "acceptance_cases": [
+        "PROD-A03"
+      ],
+      "runtime_status": "not-run"
+    },
+    {
+      "id": "PROD-004",
+      "source": "docs/spec/product.md",
+      "acceptance_cases": [
+        "PROD-A04"
+      ],
+      "runtime_status": "not-run"
+    },
+    {
+      "id": "PROD-005",
+      "source": "docs/spec/product.md",
+      "acceptance_cases": [
+        "PROD-A04"
+      ],
+      "runtime_status": "not-run"
+    },
+    {
+      "id": "PROD-006",
+      "source": "docs/spec/product.md",
+      "acceptance_cases": [
+        "PROD-A05"
+      ],
+      "runtime_status": "not-run"
+    },
+    {
+      "id": "PROD-007",
+      "source": "docs/spec/product.md",
+      "acceptance_cases": [
+        "PROD-A06"
+      ],
+      "runtime_status": "not-run"
+    },
+    {
+      "id": "PROD-008",
+      "source": "docs/spec/product.md",
+      "acceptance_cases": [
+        "PROD-A07"
+      ],
+      "runtime_status": "not-run"
+    },
+    {
+      "id": "PROD-009",
+      "source": "docs/spec/product.md",
+      "acceptance_cases": [
+        "PROD-A08"
+      ],
+      "runtime_status": "not-run"
+    },
+    {
+      "id": "PROD-010",
+      "source": "docs/spec/product.md",
+      "acceptance_cases": [
+        "PROD-A06",
+        "PROD-A08"
+      ],
+      "runtime_status": "not-run"
+    },
+    {
+      "id": "PROD-011",
+      "source": "docs/spec/product.md",
+      "acceptance_cases": [
+        "PROD-A09"
+      ],
+      "runtime_status": "not-run"
+    },
+    {
+      "id": "PROD-012",
+      "source": "docs/spec/product.md",
+      "acceptance_cases": [
+        "PROD-A03",
+        "PROD-A09"
+      ],
+      "runtime_status": "not-run"
+    },
+    {
+      "id": "PROD-013",
+      "source": "docs/spec/product.md",
+      "acceptance_cases": [
+        "PROD-A02"
+      ],
+      "runtime_status": "not-run"
+    },
+    {
+      "id": "PROD-014",
+      "source": "docs/spec/product.md",
+      "acceptance_cases": [
+        "PROD-A01"
+      ],
+      "runtime_status": "not-run"
+    },
+    {
+      "id": "PROD-015",
+      "source": "docs/spec/product.md",
+      "acceptance_cases": [
+        "PROD-A05",
+        "PROD-A10"
+      ],
+      "runtime_status": "not-run"
+    },
+    {
+      "id": "PROD-016",
+      "source": "docs/spec/product.md",
+      "acceptance_cases": [
+        "PROD-A10"
+      ],
+      "runtime_status": "not-run"
+    },
+    {
+      "id": "PRV-001",
+      "source": "docs/spec/privacy.md",
+      "acceptance_cases": [
+        "PRV-A01"
+      ],
+      "runtime_status": "not-run"
+    },
+    {
+      "id": "PRV-002",
+      "source": "docs/spec/privacy.md",
+      "acceptance_cases": [
+        "PRV-A01"
+      ],
+      "runtime_status": "not-run"
+    },
+    {
+      "id": "PRV-003",
+      "source": "docs/spec/privacy.md",
+      "acceptance_cases": [
+        "PRV-A02"
+      ],
+      "runtime_status": "not-run"
+    },
+    {
+      "id": "PRV-004",
+      "source": "docs/spec/privacy.md",
+      "acceptance_cases": [
+        "PRV-A02",
+        "PRV-A03"
+      ],
+      "runtime_status": "not-run"
+    },
+    {
+      "id": "PRV-005",
+      "source": "docs/spec/privacy.md",
+      "acceptance_cases": [
+        "PRV-A04"
+      ],
+      "runtime_status": "not-run"
+    },
+    {
+      "id": "PRV-006",
+      "source": "docs/spec/privacy.md",
+      "acceptance_cases": [
+        "PRV-A04"
+      ],
+      "runtime_status": "not-run"
+    },
+    {
+      "id": "PRV-007",
+      "source": "docs/spec/privacy.md",
+      "acceptance_cases": [
+        "PRV-A05"
+      ],
+      "runtime_status": "not-run"
+    },
+    {
+      "id": "PRV-008",
+      "source": "docs/spec/privacy.md",
+      "acceptance_cases": [
+        "PRV-A05"
+      ],
+      "runtime_status": "not-run"
+    },
+    {
+      "id": "PRV-009",
+      "source": "docs/spec/privacy.md",
+      "acceptance_cases": [
+        "PRV-A06",
+        "PRV-A15"
+      ],
+      "runtime_status": "not-run"
+    },
+    {
+      "id": "PRV-010",
+      "source": "docs/spec/privacy.md",
+      "acceptance_cases": [
+        "PRV-A07",
+        "PRV-A08"
+      ],
+      "runtime_status": "not-run"
+    },
+    {
+      "id": "PRV-011",
+      "source": "docs/spec/privacy.md",
+      "acceptance_cases": [
+        "PRV-A07"
+      ],
+      "runtime_status": "not-run"
+    },
+    {
+      "id": "PRV-012",
+      "source": "docs/spec/privacy.md",
+      "acceptance_cases": [
+        "PRV-A08"
+      ],
+      "runtime_status": "not-run"
+    },
+    {
+      "id": "PRV-013",
+      "source": "docs/spec/privacy.md",
+      "acceptance_cases": [
+        "PRV-A06"
+      ],
+      "runtime_status": "not-run"
+    },
+    {
+      "id": "PRV-014",
+      "source": "docs/spec/privacy.md",
+      "acceptance_cases": [
+        "PRV-A03",
+        "PRV-A09"
+      ],
+      "runtime_status": "not-run"
+    },
+    {
+      "id": "PRV-015",
+      "source": "docs/spec/privacy.md",
+      "acceptance_cases": [
+        "PRV-A09"
+      ],
+      "runtime_status": "not-run"
+    },
+    {
+      "id": "PRV-016",
+      "source": "docs/spec/privacy.md",
+      "acceptance_cases": [
+        "PRV-A10"
+      ],
+      "runtime_status": "not-run"
+    },
+    {
+      "id": "PRV-017",
+      "source": "docs/spec/privacy.md",
+      "acceptance_cases": [
+        "PRV-A11"
+      ],
+      "runtime_status": "not-run"
+    },
+    {
+      "id": "PRV-018",
+      "source": "docs/spec/privacy.md",
+      "acceptance_cases": [
+        "PRV-A12",
+        "PRV-A15"
+      ],
+      "runtime_status": "not-run"
+    },
+    {
+      "id": "PRV-019",
+      "source": "docs/spec/privacy.md",
+      "acceptance_cases": [
+        "PRV-A11",
+        "PRV-A13"
+      ],
+      "runtime_status": "not-run"
+    },
+    {
+      "id": "PRV-020",
+      "source": "docs/spec/privacy.md",
+      "acceptance_cases": [
+        "PRV-A14"
+      ],
+      "runtime_status": "not-run"
+    },
+    {
+      "id": "UX-001",
+      "source": "docs/spec/design.md",
+      "acceptance_cases": [
+        "UX-A01"
+      ],
+      "runtime_status": "not-run"
+    },
+    {
+      "id": "UX-002",
+      "source": "docs/spec/design.md",
+      "acceptance_cases": [
+        "UX-A01",
+        "UX-A03"
+      ],
+      "runtime_status": "not-run"
+    },
+    {
+      "id": "UX-003",
+      "source": "docs/spec/design.md",
+      "acceptance_cases": [
+        "UX-A02"
+      ],
+      "runtime_status": "not-run"
+    },
+    {
+      "id": "UX-004",
+      "source": "docs/spec/design.md",
+      "acceptance_cases": [
+        "UX-A03",
+        "UX-A04"
+      ],
+      "runtime_status": "not-run"
+    },
+    {
+      "id": "UX-005",
+      "source": "docs/spec/design.md",
+      "acceptance_cases": [
+        "UX-A04"
+      ],
+      "runtime_status": "not-run"
+    },
+    {
+      "id": "UX-006",
+      "source": "docs/spec/design.md",
+      "acceptance_cases": [
+        "UX-A05"
+      ],
+      "runtime_status": "not-run"
+    },
+    {
+      "id": "UX-007",
+      "source": "docs/spec/design.md",
+      "acceptance_cases": [
+        "UX-A05"
+      ],
+      "runtime_status": "not-run"
+    },
+    {
+      "id": "UX-008",
+      "source": "docs/spec/design.md",
+      "acceptance_cases": [
+        "UX-A06"
+      ],
+      "runtime_status": "not-run"
+    },
+    {
+      "id": "UX-009",
+      "source": "docs/spec/design.md",
+      "acceptance_cases": [
+        "UX-A07"
+      ],
+      "runtime_status": "not-run"
+    },
+    {
+      "id": "UX-010",
+      "source": "docs/spec/design.md",
+      "acceptance_cases": [
+        "UX-A08"
+      ],
+      "runtime_status": "not-run"
+    },
+    {
+      "id": "UX-011",
+      "source": "docs/spec/design.md",
+      "acceptance_cases": [
+        "UX-A09"
+      ],
+      "runtime_status": "not-run"
+    },
+    {
+      "id": "UX-012",
+      "source": "docs/spec/design.md",
+      "acceptance_cases": [
+        "UX-A10"
+      ],
+      "runtime_status": "not-run"
+    },
+    {
+      "id": "UX-013",
+      "source": "docs/spec/design.md",
+      "acceptance_cases": [
+        "UX-A11"
+      ],
+      "runtime_status": "not-run"
+    },
+    {
+      "id": "UX-014",
+      "source": "docs/spec/design.md",
+      "acceptance_cases": [
+        "UX-A03",
+        "UX-A11"
+      ],
+      "runtime_status": "not-run"
+    },
+    {
+      "id": "UX-015",
+      "source": "docs/spec/design.md",
+      "acceptance_cases": [
+        "UX-A02",
+        "UX-A06"
+      ],
+      "runtime_status": "not-run"
+    },
+    {
+      "id": "UX-016",
+      "source": "docs/spec/design.md",
+      "acceptance_cases": [
+        "UX-A12"
+      ],
+      "runtime_status": "not-run"
+    }
+  ],
+  "cases": [
+    {
+      "id": "API-A01",
+      "source": "docs/spec/protocol.md",
+      "scenario": "Validate four-operation fixtures, including schema-valid bad cue order",
+      "expected_result": "Structural results are reported separately; semantic expectations remain not-run",
+      "runtime_status": "not-run"
+    },
+    {
+      "id": "API-A02",
+      "source": "docs/spec/protocol.md",
+      "scenario": "Reordered JSON keys and canonical UUID spelling; same key with changed title",
+      "expected_result": "Same semantic digest replays; changed content conflicts; user text is preserved",
+      "runtime_status": "not-run"
+    },
+    {
+      "id": "API-A03",
+      "source": "docs/spec/protocol.md",
+      "scenario": "Forged actor fields, old epoch after re-pair, remote focus stop while offline",
+      "expected_result": "Body authority rejected; stale queue fenced; remote stop remains pending",
+      "runtime_status": "not-run"
+    },
+    {
+      "id": "API-A04",
+      "source": "docs/spec/protocol.md",
+      "scenario": "Concurrent duplicate command and crash after commit before reply",
+      "expected_result": "One owning outcome; retry returns receipt despite advanced revision; no repeated effect",
+      "runtime_status": "not-run"
+    },
+    {
+      "id": "API-A05",
+      "source": "docs/spec/protocol.md",
+      "scenario": "Erase result body, retry old command, restore retired-epoch backup",
+      "expected_result": "Minimal outcome remains fenced; no body recreation or effect replay",
+      "runtime_status": "not-run"
+    },
+    {
+      "id": "API-A06",
+      "source": "docs/spec/protocol.md",
+      "scenario": "Provider timeout follows local event-edit acceptance",
+      "expected_result": "Local committed receipt and unknown external outcome remain separate",
+      "runtime_status": "not-run"
+    },
+    {
+      "id": "API-A07",
+      "source": "docs/spec/protocol.md",
+      "scenario": "Unsupported operation, unknown field, huge envelope, omitted dependency",
+      "expected_result": "Refusal before mutation; no unrestricted payload fallback",
+      "runtime_status": "not-run"
+    },
+    {
+      "id": "API-A08",
+      "source": "docs/spec/protocol.md",
+      "scenario": "Local stop races session update while host/model unavailable; aggregate stop has stale revision",
+      "expected_result": "Local suppression commits immediately; aggregate mutation rejects stale revision and reconciles later without removing suppression, retargeting, or task/calendar edit",
+      "runtime_status": "not-run"
+    },
+    {
+      "id": "ARC-A01",
+      "source": "docs/spec/architecture.md",
+      "scenario": "Accept a local event move; lose the provider response after one of two writes",
+      "expected_result": "Local acceptance and each external outcome remain distinct; no whole-plan replay",
+      "runtime_status": "not-run"
+    },
+    {
+      "id": "ARC-A02",
+      "source": "docs/spec/architecture.md",
+      "scenario": "Start distinct sessions offline on two devices, stop one, then synchronize stale projections",
+      "expected_result": "One owner per session; no restarted timer, invented global exclusivity or calendar mutation",
+      "runtime_status": "not-run"
+    },
+    {
+      "id": "ARC-A03",
+      "source": "docs/spec/architecture.md",
+      "scenario": "Forged actor/grant fields, stale model proposal and direct plugin mutation attempt",
+      "expected_result": "Owner rejects invalid authority or revisions before state or effects change",
+      "runtime_status": "not-run"
+    },
+    {
+      "id": "ARC-A04",
+      "source": "docs/spec/architecture.md",
+      "scenario": "Disable the model and provider adapters; run deterministic fixtures and supported offline actions",
+      "expected_result": "Core transitions do not depend on adapters; offline intent remains visibly provisional",
+      "runtime_status": "not-run"
+    },
+    {
+      "id": "ARC-A05",
+      "source": "docs/spec/architecture.md",
+      "scenario": "Saturate model/plugin queues and block an external request while a reminder becomes due",
+      "expected_result": "Bounded resources and cancellation; reminder admission does not wait on that work",
+      "runtime_status": "not-run"
+    },
+    {
+      "id": "ARC-A06",
+      "source": "docs/spec/architecture.md",
+      "scenario": "Remote page requests native bridge access; unpaired client sends commands; paired connection drops",
+      "expected_result": "Access denied; no raw runtime access; unacknowledged changes remain pending",
+      "runtime_status": "not-run"
+    },
+    {
+      "id": "ARC-A07",
+      "source": "docs/spec/architecture.md",
+      "scenario": "Delete sensitive receipt payload, compact under the epoch contract, then restore an old backup/queue",
+      "expected_result": "Redacted prior outcome or expired identity; no replay and no silent incompatible migration",
+      "runtime_status": "not-run"
+    },
+    {
+      "id": "CAL-A01",
+      "source": "docs/spec/calendar.md",
+      "scenario": "Use free/busy-only access, attendee access, and organizer access",
+      "expected_result": "Capabilities and replacement limits remain explicit; no authority or audience expansion",
+      "runtime_status": "not-run"
+    },
+    {
+      "id": "CAL-A02",
+      "source": "docs/spec/calendar.md",
+      "scenario": "All-day/multiday, floating, invalid/ambiguous local times, travel and changed zone data",
+      "expected_result": "Value kind and original intent survive; unresolved times are not silently placed",
+      "runtime_status": "not-run"
+    },
+    {
+      "id": "CAL-A03",
+      "source": "docs/spec/calendar.md",
+      "scenario": "Move/cancel an occurrence, then edit following instances with existing exceptions",
+      "expected_result": "Original instance identity and prior history survive; scope is explicit",
+      "runtime_status": "not-run"
+    },
+    {
+      "id": "CAL-A04",
+      "source": "docs/spec/calendar.md",
+      "scenario": "Hostile import and unbounded/dense recurrence exceed ceilings",
+      "expected_result": "Bounded work and explicit incomplete coverage; no false free time",
+      "runtime_status": "not-run"
+    },
+    {
+      "id": "CAL-A05",
+      "source": "docs/spec/calendar.md",
+      "scenario": "External edit races a pending local time move",
+      "expected_result": "Base/current/desired are preserved; conditional conflict prevents overwrite",
+      "runtime_status": "not-run"
+    },
+    {
+      "id": "CAL-A06",
+      "source": "docs/spec/calendar.md",
+      "scenario": "Provider accepts creation, response is lost, worker restarts",
+      "expected_result": "Same identity is reconciled; no blind duplicate create",
+      "runtime_status": "not-run"
+    },
+    {
+      "id": "CAL-A07",
+      "source": "docs/spec/calendar.md",
+      "scenario": "Some plan operations succeed, another conflicts, permission is revoked",
+      "expected_result": "Per-operation outcomes; no whole-plan replay or unconditional compensation",
+      "runtime_status": "not-run"
+    },
+    {
+      "id": "CAL-A08",
+      "source": "docs/spec/calendar.md",
+      "scenario": "Crash across page commit; expired token; incomplete full refresh",
+      "expected_result": "Safe replay; new token only after completion; native and pending state retained",
+      "runtime_status": "not-run"
+    },
+    {
+      "id": "CAL-A09",
+      "source": "docs/spec/calendar.md",
+      "scenario": "Delete, then receive stale update and permission-related not-found response",
+      "expected_result": "No resurrection; ambiguous access failure is not deletion evidence",
+      "runtime_status": "not-run"
+    },
+    {
+      "id": "CAL-A10",
+      "source": "docs/spec/calendar.md",
+      "scenario": "Offline 14:00-to-16:00 move plus independent local suppression",
+      "expected_result": "Last-confirmed and pending states remain visible; suppression survives reconciliation",
+      "runtime_status": "not-run"
+    },
+    {
+      "id": "CAL-A11",
+      "source": "docs/spec/calendar.md",
+      "scenario": "Reimport alarm/invitation-bearing data, edit one field, export and restore",
+      "expected_result": "No implicit effects; untouched fields retained; fidelity and quarantined work are explicit",
+      "runtime_status": "not-run"
+    },
+    {
+      "id": "DAL-A01",
+      "source": "docs/spec/dalgona-integration.md",
+      "scenario": "Stock daemon, missing capability, wrong build and incompatible native delivery",
+      "expected_result": "No personal prompt sent; AI unavailable; deterministic core works",
+      "runtime_status": "not-run"
+    },
+    {
+      "id": "DAL-A02",
+      "source": "docs/spec/dalgona-integration.md",
+      "scenario": "Sentinel plugin, MCP command, reporter, external runner and discovery files in configured locations",
+      "expected_result": "No forbidden initialization or ambient execution before or after thread creation",
+      "runtime_status": "not-run"
+    },
+    {
+      "id": "DAL-A03",
+      "source": "docs/spec/dalgona-integration.md",
+      "scenario": "Empty allowlist round-trip; missing policy; same ID with changed digest; cold and warm resume",
+      "expected_result": "Exact empty tools retained or execution refused; never default coding authority",
+      "runtime_status": "not-run"
+    },
+    {
+      "id": "DAL-A04",
+      "source": "docs/spec/dalgona-integration.md",
+      "scenario": "Fork, replay, descendant, ordinary start and foreign-thread/history/receipt handles",
+      "expected_result": "Initial forbidden routes denied; no unrelated data or broader authority",
+      "runtime_status": "not-run"
+    },
+    {
+      "id": "DAL-A05",
+      "source": "docs/spec/dalgona-integration.md",
+      "scenario": "Call direct exec, workspace read/write, terminal, config mutation and an unregistered new method without a thread",
+      "expected_result": "Server rejects before I/O; client-wrapper bypass changes nothing",
+      "runtime_status": "not-run"
+    },
+    {
+      "id": "DAL-A06",
+      "source": "docs/spec/dalgona-integration.md",
+      "scenario": "File mention, local image, skill/path input and client cwd override through start/steer/resume",
+      "expected_result": "Literal text or typed rejection; sentinel files never read",
+      "runtime_status": "not-run"
+    },
+    {
+      "id": "DAL-A07",
+      "source": "docs/spec/dalgona-integration.md",
+      "scenario": "Malformed/partial model output, cancellation, oversized reply, stale proposal and disconnected stream",
+      "expected_result": "Bounded recovery or explicit uncertainty; no partial domain effect",
+      "runtime_status": "not-run"
+    },
+    {
+      "id": "DAL-A08",
+      "source": "docs/spec/dalgona-integration.md",
+      "scenario": "Source instruction injection, redirect to local/metadata destination and missing source response",
+      "expected_result": "Scope preserved; blocked egress visible; no fabricated citation",
+      "runtime_status": "not-run"
+    },
+    {
+      "id": "DAL-A09",
+      "source": "docs/spec/dalgona-integration.md",
+      "scenario": "Delete data with active runtime traces and a derived journal mirror",
+      "expected_result": "Runtime stopped/retired; actual trace outcome reported; canonical tasks survive",
+      "runtime_status": "not-run"
+    },
+    {
+      "id": "DAL-A10",
+      "source": "docs/spec/dalgona-integration.md",
+      "scenario": "Review release dependency graph and distribution contents",
+      "expected_result": "No illegal internal import, private runtime fork assumption or missing rights decision",
+      "runtime_status": "not-run"
+    },
+    {
+      "id": "DOM-A01",
+      "source": "docs/spec/domain.md",
+      "scenario": "Device attempts provider mutation; create a deleted ID; exhaust a revision",
+      "expected_result": "Authority denied; tombstone blocks reuse; revision never wraps",
+      "runtime_status": "not-run"
+    },
+    {
+      "id": "DOM-A02",
+      "source": "docs/spec/domain.md",
+      "scenario": "Capture offline; complete twice under one key and again under a fresh key",
+      "expected_result": "Capture is retained; replay returns one completion; fresh invalid transition conflicts",
+      "runtime_status": "not-run"
+    },
+    {
+      "id": "DOM-A03",
+      "source": "docs/spec/domain.md",
+      "scenario": "Duplicate offline recurring completion, then restore the original instance",
+      "expected_result": "One successor; history retained; restore does not duplicate or erase the successor",
+      "runtime_status": "not-run"
+    },
+    {
+      "id": "DOM-A04",
+      "source": "docs/spec/domain.md",
+      "scenario": "Move/remove a task block beside overlapping imported commitments",
+      "expected_result": "Task deadline and meeting remain intact; source overlap remains visible",
+      "runtime_status": "not-run"
+    },
+    {
+      "id": "DOM-A05",
+      "source": "docs/spec/domain.md",
+      "scenario": "Stale coverage and manual edit race a proposal; native dependency cycle and imported unresolved edge",
+      "expected_result": "Stale acceptance makes no partial local change; native cycle is rejected; imported conflict stays visible; actual manual completion remains allowed",
+      "runtime_status": "not-run"
+    },
+    {
+      "id": "DOM-A06",
+      "source": "docs/spec/domain.md",
+      "scenario": "Crash before/after commit and lose the command acknowledgement",
+      "expected_result": "All-or-none local commit; one receipt; external state is reported separately",
+      "runtime_status": "not-run"
+    },
+    {
+      "id": "DOM-A07",
+      "source": "docs/spec/domain.md",
+      "scenario": "Offline task completion conflicts after local notification suppression",
+      "expected_result": "Intent survives; task is visibly provisional/conflicted; suppression remains effective",
+      "runtime_status": "not-run"
+    },
+    {
+      "id": "DOM-A08",
+      "source": "docs/spec/domain.md",
+      "scenario": "Undo after a later local edit and after a provider write",
+      "expected_result": "Revision conflict preserves later edit; remote compensation needs a fresh precondition",
+      "runtime_status": "not-run"
+    },
+    {
+      "id": "DOM-A09",
+      "source": "docs/spec/domain.md",
+      "scenario": "Restore old backup and rebuild provider/index state after deletion",
+      "expected_result": "No retired epoch or queued effect reactivates; deleted payload does not return",
+      "runtime_status": "not-run"
+    },
+    {
+      "id": "DOM-A10",
+      "source": "docs/spec/domain.md",
+      "scenario": "Model unavailable; missed tasks and no capacity declaration",
+      "expected_result": "Manual loop works; no diagnosis, coercive reminder, or invented capacity appears",
+      "runtime_status": "not-run"
+    },
+    {
+      "id": "MND-A01",
+      "source": "docs/spec/mindful.md",
+      "scenario": "Start a task, then deliberately start focus with no cues",
+      "expected_result": "Task start produces no monitoring; the silent session makes no health or attention claim",
+      "runtime_status": "not-run"
+    },
+    {
+      "id": "MND-A02",
+      "source": "docs/spec/mindful.md",
+      "scenario": "Start distinct sessions on two offline devices; retry each start",
+      "expected_result": "One session per local device, no duplicate timer, no claim of global exclusivity",
+      "runtime_status": "not-run"
+    },
+    {
+      "id": "MND-A03",
+      "source": "docs/spec/mindful.md",
+      "scenario": "Fail the durable start; separately stop an existing session during host outage",
+      "expected_result": "Failed start creates no hidden cue; existing local stop still prevents new admissions",
+      "runtime_status": "not-run"
+    },
+    {
+      "id": "MND-A04",
+      "source": "docs/spec/mindful.md",
+      "scenario": "Change wall time, sleep, pause, kill the process, and reboot",
+      "expected_result": "Duration semantics remain explicit; unverified reboot continuity becomes Interrupted",
+      "runtime_status": "not-run"
+    },
+    {
+      "id": "MND-A05",
+      "source": "docs/spec/mindful.md",
+      "scenario": "Reach the chosen duration with one explicitly listed final cue",
+      "expected_result": "The cue may fire once within validity; no forced stop or extra cue is created",
+      "runtime_status": "not-run"
+    },
+    {
+      "id": "MND-A06",
+      "source": "docs/spec/mindful.md",
+      "scenario": "Pause and ground, then exit support",
+      "expected_result": "Focus stays paused, expired optional cues do not replay, and appointments retain their policy",
+      "runtime_status": "not-run"
+    },
+    {
+      "id": "MND-A07",
+      "source": "docs/spec/mindful.md",
+      "scenario": "Ignore a cue, revise policy, and reconnect after several boundaries",
+      "expected_result": "Terminal cues stay terminal; no escalation or cue burst occurs",
+      "runtime_status": "not-run"
+    },
+    {
+      "id": "MND-A08",
+      "source": "docs/spec/mindful.md",
+      "scenario": "An appointment move is pending, then confirmed",
+      "expected_result": "Cues describe the last-confirmed state until confirmation; obsolete pending cues are invalidated",
+      "runtime_status": "not-run"
+    },
+    {
+      "id": "MND-A09",
+      "source": "docs/spec/mindful.md",
+      "scenario": "Continue beyond a planning boundary, then wrap up",
+      "expected_result": "A conflict is visible without moving it; only Agenda's own context is saved",
+      "runtime_status": "not-run"
+    },
+    {
+      "id": "MND-A10",
+      "source": "docs/spec/mindful.md",
+      "scenario": "Stop locally, deliver a stale host projection, and request remote stop from an offline owner",
+      "expected_result": "Local stop survives; remote acknowledgement is not invented",
+      "runtime_status": "not-run"
+    },
+    {
+      "id": "MND-A11",
+      "source": "docs/spec/mindful.md",
+      "scenario": "Choose Help me stop and decline every exercise",
+      "expected_result": "Silent rest or direct return is available without a questionnaire or penalty",
+      "runtime_status": "not-run"
+    },
+    {
+      "id": "MND-A12",
+      "source": "docs/spec/mindful.md",
+      "scenario": "Supply unreviewed generated steps or an unlicensed pack",
+      "expected_result": "The player refuses activation; cited source existence is not treated as content approval",
+      "runtime_status": "not-run"
+    },
+    {
+      "id": "MND-A13",
+      "source": "docs/spec/mindful.md",
+      "scenario": "Exclude audio during playback and press Stop while the host is unavailable",
+      "expected_result": "Owned affected output and future steps stop; assistive technology remains under user control",
+      "runtime_status": "not-run"
+    },
+    {
+      "id": "MND-A14",
+      "source": "docs/spec/mindful.md",
+      "scenario": "Disable personal history and inspect telemetry and metrics",
+      "expected_result": "Necessary minimal receipts remain bounded; no hidden health inference or productivity ranking exists",
+      "runtime_status": "not-run"
+    },
+    {
+      "id": "NOT-A01",
+      "source": "docs/spec/notifications.md",
+      "scenario": "Import provider reminders; miss tasks without enabling coaching",
+      "expected_result": "No extra authority; notification owner/overlap is explicit",
+      "runtime_status": "not-run"
+    },
+    {
+      "id": "NOT-A02",
+      "source": "docs/spec/notifications.md",
+      "scenario": "Model fails and a reminder becomes due with private support context nearby",
+      "expected_result": "Approved deterministic reminder remains available; no private data enters logs or lock screen",
+      "runtime_status": "not-run"
+    },
+    {
+      "id": "NOT-A03",
+      "source": "docs/spec/notifications.md",
+      "scenario": "Deliver slot, edit text, hand off owner, then rebuild schedule",
+      "expected_result": "Stable identity remains terminal; no new automatic delivery",
+      "runtime_status": "not-run"
+    },
+    {
+      "id": "NOT-A04",
+      "source": "docs/spec/notifications.md",
+      "scenario": "Barrier before/after admission races local quiet; local focus stop has a stale aggregate revision",
+      "expected_result": "Durable local suppression blocks later admissions despite revision conflict; earlier attempt remains in flight/uncertain; state reconciliation cannot remove suppression",
+      "runtime_status": "not-run"
+    },
+    {
+      "id": "NOT-A05",
+      "source": "docs/spec/notifications.md",
+      "scenario": "Crash after claim versus after admission; transport acknowledgement lost",
+      "expected_result": "Unadmitted work recovers; uncertain attempt is not blindly resent",
+      "runtime_status": "not-run"
+    },
+    {
+      "id": "NOT-A06",
+      "source": "docs/spec/notifications.md",
+      "scenario": "DST gap/fold, wall-clock rollback, sleep across several optional cues",
+      "expected_result": "Declared semantics; no stretched duration or overdue cue burst",
+      "runtime_status": "not-run"
+    },
+    {
+      "id": "NOT-A07",
+      "source": "docs/spec/notifications.md",
+      "scenario": "Focus cue, appointment and grounding coincide",
+      "expected_result": "Shared policy coalesces only allowed cues; appointment remains governed by its own rule",
+      "runtime_status": "not-run"
+    },
+    {
+      "id": "NOT-A08",
+      "source": "docs/spec/notifications.md",
+      "scenario": "Partial OS registration; stale callback; offline old owner; uncertain validity after reboot",
+      "expected_result": "Truthful installation state; old callbacks fail checks; no unsafe takeover",
+      "runtime_status": "not-run"
+    },
+    {
+      "id": "NOT-A09",
+      "source": "docs/spec/notifications.md",
+      "scenario": "Offline suppression conflicts with task edit; provider refresh and old bundle follow",
+      "expected_result": "Suppression survives; pending/confirmed/installed facts remain separate",
+      "runtime_status": "not-run"
+    },
+    {
+      "id": "NOT-A10",
+      "source": "docs/spec/notifications.md",
+      "scenario": "Upload a stopped Focus session from another device",
+      "expected_result": "History updates only; no duplicate timer or cue",
+      "runtime_status": "not-run"
+    },
+    {
+      "id": "NOT-A11",
+      "source": "docs/spec/notifications.md",
+      "scenario": "Permission revoked or device offline during deletion",
+      "expected_result": "Capability/erasure remain pending or unavailable, never falsely complete",
+      "runtime_status": "not-run"
+    },
+    {
+      "id": "PLG-A01",
+      "source": "docs/spec/plugins.md",
+      "scenario": "Inert pack includes executable registration; two sources claim the same package ID",
+      "expected_result": "No execution or search-path winner; invalid/ambiguous package refused",
+      "runtime_status": "not-run"
+    },
+    {
+      "id": "PLG-A02",
+      "source": "docs/spec/plugins.md",
+      "scenario": "Undeclared import, schema/digest mismatch, forged actor and ungranted resource/field",
+      "expected_result": "Activation or admission denied before disclosure/effect",
+      "runtime_status": "not-run"
+    },
+    {
+      "id": "PLG-A03",
+      "source": "docs/spec/plugins.md",
+      "scenario": "Guest attempts environment, file, socket, daemon or sensitive-support access",
+      "expected_result": "Only admitted snapshot and bounded standard I/O available",
+      "runtime_status": "not-run"
+    },
+    {
+      "id": "PLG-A04",
+      "source": "docs/spec/plugins.md",
+      "scenario": "Partial/multiple JSON results, invalid UTF-8, trap and stale output revisions",
+      "expected_result": "No partial proposal; typed failure or revision rejection",
+      "runtime_status": "not-run"
+    },
+    {
+      "id": "PLG-A05",
+      "source": "docs/spec/plugins.md",
+      "scenario": "Oversized/malicious artifact, expensive compile, infinite loop, memory growth and cache churn",
+      "expected_result": "Worker/guest limits enforced; core survives; reminder path remains responsive",
+      "runtime_status": "not-run"
+    },
+    {
+      "id": "PLG-A06",
+      "source": "docs/spec/plugins.md",
+      "scenario": "Mid-invocation update, new privilege and failed future state migration",
+      "expected_result": "Existing invocation stays pinned; added access awaits grant; incompatible activation/rollback refused",
+      "runtime_status": "not-run"
+    },
+    {
+      "id": "PLG-A07",
+      "source": "docs/spec/plugins.md",
+      "scenario": "Revoke while queued, executing, and immediately before proposal admission",
+      "expected_result": "No admission after revocation; guest/projection removed; prior effect outcome reported truthfully",
+      "runtime_status": "not-run"
+    },
+    {
+      "id": "PLG-A08",
+      "source": "docs/spec/plugins.md",
+      "scenario": "Resume a workflow after a completed step, change its draft, and exclude cached support content",
+      "expected_result": "No duplicate effect or silent version change; excluded content does not play",
+      "runtime_status": "not-run"
+    },
+    {
+      "id": "PROD-A01",
+      "source": "docs/spec/product.md",
+      "scenario": "Delete a research conversation after accepting its draft",
+      "expected_result": "The draft remains editable and its sources remain inspectable",
+      "runtime_status": "not-run"
+    },
+    {
+      "id": "PROD-A02",
+      "source": "docs/spec/product.md",
+      "scenario": "Enter no health information and decline Mindful",
+      "expected_result": "The normal task/calendar flow remains available",
+      "runtime_status": "not-run"
+    },
+    {
+      "id": "PROD-A03",
+      "source": "docs/spec/product.md",
+      "scenario": "Create a native event and task without a provider account or model",
+      "expected_result": "Native ownership works; connected stale data remains labeled stale",
+      "runtime_status": "not-run"
+    },
+    {
+      "id": "PROD-A04",
+      "source": "docs/spec/product.md",
+      "scenario": "Complete a recurring occurrence once and remove one work block",
+      "expected_result": "The series, task, and meeting retain their distinct states",
+      "runtime_status": "not-run"
+    },
+    {
+      "id": "PROD-A05",
+      "source": "docs/spec/product.md",
+      "scenario": "Rehearse supported import, repeat import, export, and departure",
+      "expected_result": "No duplicates or hidden effects; unsupported fields are reported",
+      "runtime_status": "not-run"
+    },
+    {
+      "id": "PROD-A06",
+      "source": "docs/spec/product.md",
+      "scenario": "Move an appointment under proper authority",
+      "expected_result": "Linked private blocks are proposed coherently and fixed conflicts remain visible",
+      "runtime_status": "not-run"
+    },
+    {
+      "id": "PROD-A07",
+      "source": "docs/spec/product.md",
+      "scenario": "Retire an obsolete goal",
+      "expected_result": "No failure badge or automatic deletion of unrelated tasks",
+      "runtime_status": "not-run"
+    },
+    {
+      "id": "PROD-A08",
+      "source": "docs/spec/product.md",
+      "scenario": "Reduce availability and request a smaller plan",
+      "expected_result": "Deadlines and protected time remain; unplaced work is named",
+      "runtime_status": "not-run"
+    },
+    {
+      "id": "PROD-A09",
+      "source": "docs/spec/product.md",
+      "scenario": "A model provider fails during a routine",
+      "expected_result": "The failure is visible; reminders and native editing continue under their own policies",
+      "runtime_status": "not-run"
+    },
+    {
+      "id": "PROD-A10",
+      "source": "docs/spec/product.md",
+      "scenario": "Publish a pilot report",
+      "expected_result": "Pending checks, measured behavior, participant feedback, and untested efficacy are separate",
+      "runtime_status": "not-run"
+    },
+    {
+      "id": "PRV-A01",
+      "source": "docs/spec/privacy.md",
+      "scenario": "Inspect stores after a task is missed and a focus cue ignored",
+      "expected_result": "Data classes have explicit purposes; no accepted diagnosis or motivation claim is created",
+      "runtime_status": "not-run"
+    },
+    {
+      "id": "PRV-A02",
+      "source": "docs/spec/privacy.md",
+      "scenario": "Forget a remembered detail while its source event remains; then rerun summarization",
+      "expected_result": "Memory is removed; retained source scope is visible; known excluded fields are not re-derived",
+      "runtime_status": "not-run"
+    },
+    {
+      "id": "PRV-A03",
+      "source": "docs/spec/privacy.md",
+      "scenario": "Erase a source while a model response is in flight",
+      "expected_result": "The delayed response cannot commit a derivative that crosses the new erasure generation",
+      "runtime_status": "not-run"
+    },
+    {
+      "id": "PRV-A04",
+      "source": "docs/spec/privacy.md",
+      "scenario": "Research with selected tasks while sharing a Busy block",
+      "expected_result": "Model and outgoing calendar fields omit ungranted support records, private notes, and credentials",
+      "runtime_status": "not-run"
+    },
+    {
+      "id": "PRV-A05",
+      "source": "docs/spec/privacy.md",
+      "scenario": "Inspect SQLite/WAL and lock the content key",
+      "expected_result": "No plaintext sensitive payload or search copy; unavailable keys cause no plaintext fallback",
+      "runtime_status": "not-run"
+    },
+    {
+      "id": "PRV-A06",
+      "source": "docs/spec/privacy.md",
+      "scenario": "Expire full execution bodies and diagnostic logs",
+      "expected_result": "Bodies and logs expire under separate policies; user audit text does not survive in a diagnostic loophole",
+      "runtime_status": "not-run"
+    },
+    {
+      "id": "PRV-A07",
+      "source": "docs/spec/privacy.md",
+      "scenario": "Retry the same command after its full result was erased",
+      "expected_result": "A minimal redacted outcome or explicit erased-result status returns without execution or content reconstruction",
+      "runtime_status": "not-run"
+    },
+    {
+      "id": "PRV-A08",
+      "source": "docs/spec/privacy.md",
+      "scenario": "Try low-entropy payload guessing and replay from an old retired epoch",
+      "expected_result": "Unkeyed payload fingerprints are absent; the old epoch is rejected before fences are removed",
+      "runtime_status": "not-run"
+    },
+    {
+      "id": "PRV-A09",
+      "source": "docs/spec/privacy.md",
+      "scenario": "Crash during deletion after a provider request was admitted",
+      "expected_result": "The durable fence survives; local purge resumes; the admitted request remains honestly acknowledged or uncertain",
+      "runtime_status": "not-run"
+    },
+    {
+      "id": "PRV-A10",
+      "source": "docs/spec/privacy.md",
+      "scenario": "Erase while a paired phone is offline",
+      "expected_result": "Local completion and pending phone erasure are separate; expiry is not reported as byte deletion",
+      "runtime_status": "not-run"
+    },
+    {
+      "id": "PRV-A11",
+      "source": "docs/spec/privacy.md",
+      "scenario": "Restore an old backup and reconnect a stale provider mirror",
+      "expected_result": "Deleted data and archived effects do not reactivate; unresolved restore state remains quarantined",
+      "runtime_status": "not-run"
+    },
+    {
+      "id": "PRV-A12",
+      "source": "docs/spec/privacy.md",
+      "scenario": "Delete private material included in a Dalgona run",
+      "expected_result": "Affected runtime homes are stopped and retired; mirror deletion alone is not accepted as success",
+      "runtime_status": "not-run"
+    },
+    {
+      "id": "PRV-A13",
+      "source": "docs/spec/privacy.md",
+      "scenario": "Export and inspect a complete archive",
+      "expected_result": "Supported meaning and pending outcomes are present; live credentials and executable queued writes are absent",
+      "runtime_status": "not-run"
+    },
+    {
+      "id": "PRV-A14",
+      "source": "docs/spec/privacy.md",
+      "scenario": "Revoke a connector and diagnostic opt-in during pending work",
+      "expected_result": "Later admissions stop, cached projections are removed, and earlier disclosure is not falsely described as retracted",
+      "runtime_status": "not-run"
+    },
+    {
+      "id": "PRV-A15",
+      "source": "docs/spec/privacy.md",
+      "scenario": "Keep submitting new work near an old trace unit's expiry",
+      "expected_result": "New work uses a new unit and cannot extend the old unit's lifetime",
+      "runtime_status": "not-run"
+    },
+    {
+      "id": "UX-A01",
+      "source": "docs/spec/design.md",
+      "scenario": "Change density and reopen after an absence",
+      "expected_result": "Destinations and data identity remain stable",
+      "runtime_status": "not-run"
+    },
+    {
+      "id": "UX-A02",
+      "source": "docs/spec/design.md",
+      "scenario": "Disable inference and enter an ambiguous date",
+      "expected_result": "Original text is saved without a fabricated event",
+      "runtime_status": "not-run"
+    },
+    {
+      "id": "UX-A03",
+      "source": "docs/spec/design.md",
+      "scenario": "Edit a recurring event using keyboard/list and pointer/week views",
+      "expected_result": "Both paths support the same operation and communicate the same scope",
+      "runtime_status": "not-run"
+    },
+    {
+      "id": "UX-A04",
+      "source": "docs/spec/design.md",
+      "scenario": "Edit one instance, a series, and a shared invitation",
+      "expected_result": "Each exposes its distinct effect scope before commitment",
+      "runtime_status": "not-run"
+    },
+    {
+      "id": "UX-A05",
+      "source": "docs/spec/design.md",
+      "scenario": "Reduce availability without a reason",
+      "expected_result": "Frozen items remain protected and a checkpoint supports return",
+      "runtime_status": "not-run"
+    },
+    {
+      "id": "UX-A06",
+      "source": "docs/spec/design.md",
+      "scenario": "Stop work on mobile and resume on a wider display",
+      "expected_result": "Output position and unresolved sources remain available",
+      "runtime_status": "not-run"
+    },
+    {
+      "id": "UX-A07",
+      "source": "docs/spec/design.md",
+      "scenario": "Change quiet policy while the target phone is offline",
+      "expected_result": "Remote status stays Pending and appointment policy remains legible",
+      "runtime_status": "not-run"
+    },
+    {
+      "id": "UX-A08",
+      "source": "docs/spec/design.md",
+      "scenario": "Decline exercises, use silent rest, and stop",
+      "expected_result": "Direct return is available without a completion penalty",
+      "runtime_status": "not-run"
+    },
+    {
+      "id": "UX-A09",
+      "source": "docs/spec/design.md",
+      "scenario": "Share a Busy block",
+      "expected_result": "Actual outgoing fields exclude private preparation notes and reasons",
+      "runtime_status": "not-run"
+    },
+    {
+      "id": "UX-A10",
+      "source": "docs/spec/design.md",
+      "scenario": "Navigate to remote content",
+      "expected_result": "Native notification and local-cache bridge operations are unavailable to it",
+      "runtime_status": "not-run"
+    },
+    {
+      "id": "UX-A11",
+      "source": "docs/spec/design.md",
+      "scenario": "Test actual sensory and accessibility behavior",
+      "expected_result": "Contrast, focus, reflow, Korean composition, and no automatic motion/audio satisfy the declared checks",
+      "runtime_status": "not-run"
+    },
+    {
+      "id": "UX-A12",
+      "source": "docs/spec/design.md",
+      "scenario": "A participant declines personal questions and grounding",
+      "expected_result": "Useful task/calendar testing still proceeds",
+      "runtime_status": "not-run"
+    }
+  ]
+}

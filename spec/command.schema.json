@@ -1,0 +1,255 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "urn:dalgona-assistant:command-proof:1",
+  "title": "Agenda command envelope: four-operation specification proof",
+  "description": "Structural proof only. Authentication, authorization, revisions, replay fencing and cross-field domain invariants require the trusted owner.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "schema_version",
+    "command_id",
+    "idempotency_key",
+    "operation",
+    "target",
+    "precondition",
+    "payload"
+  ],
+  "properties": {
+    "schema_version": {
+      "const": "1"
+    },
+    "command_id": {
+      "type": "string",
+      "format": "uuid"
+    },
+    "idempotency_key": {
+      "type": "string",
+      "format": "uuid"
+    },
+    "operation": {
+      "enum": [
+        "task.create",
+        "task.complete",
+        "focus.start",
+        "focus.stop"
+      ]
+    },
+    "target": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "kind",
+        "id"
+      ],
+      "properties": {
+        "kind": {
+          "enum": [
+            "task",
+            "focus_session"
+          ]
+        },
+        "id": {
+          "type": "string",
+          "format": "uuid"
+        }
+      }
+    },
+    "precondition": {
+      "oneOf": [
+        {
+          "$ref": "#/$defs/absent"
+        },
+        {
+          "$ref": "#/$defs/revision"
+        }
+      ]
+    },
+    "payload": {
+      "type": "object"
+    }
+  },
+  "allOf": [
+    {
+      "if": {
+        "properties": {
+          "operation": {
+            "const": "task.create"
+          }
+        }
+      },
+      "then": {
+        "properties": {
+          "target": {
+            "properties": {
+              "kind": {
+                "const": "task"
+              }
+            }
+          },
+          "precondition": {
+            "$ref": "#/$defs/absent"
+          },
+          "payload": {
+            "$ref": "#/$defs/task_create"
+          }
+        }
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "operation": {
+            "const": "task.complete"
+          }
+        }
+      },
+      "then": {
+        "properties": {
+          "target": {
+            "properties": {
+              "kind": {
+                "const": "task"
+              }
+            }
+          },
+          "precondition": {
+            "$ref": "#/$defs/revision"
+          },
+          "payload": {
+            "$ref": "#/$defs/empty"
+          }
+        }
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "operation": {
+            "const": "focus.start"
+          }
+        }
+      },
+      "then": {
+        "properties": {
+          "target": {
+            "properties": {
+              "kind": {
+                "const": "focus_session"
+              }
+            }
+          },
+          "precondition": {
+            "$ref": "#/$defs/absent"
+          },
+          "payload": {
+            "$ref": "#/$defs/focus_start"
+          }
+        }
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "operation": {
+            "const": "focus.stop"
+          }
+        }
+      },
+      "then": {
+        "properties": {
+          "target": {
+            "properties": {
+              "kind": {
+                "const": "focus_session"
+              }
+            }
+          },
+          "precondition": {
+            "$ref": "#/$defs/revision"
+          },
+          "payload": {
+            "$ref": "#/$defs/empty"
+          }
+        }
+      }
+    }
+  ],
+  "$defs": {
+    "absent": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "kind"
+      ],
+      "properties": {
+        "kind": {
+          "const": "absent"
+        }
+      }
+    },
+    "revision": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "kind",
+        "revision"
+      ],
+      "properties": {
+        "kind": {
+          "const": "revision"
+        },
+        "revision": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 9007199254740991
+        }
+      }
+    },
+    "empty": {
+      "type": "object",
+      "additionalProperties": false,
+      "maxProperties": 0
+    },
+    "task_create": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "title"
+      ],
+      "properties": {
+        "title": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 1000,
+          "pattern": "[^\\u0009-\\u000D\\u0020\\u0085\\u00A0\\u1680\\u2000-\\u200A\\u2028\\u2029\\u202F\\u205F\\u3000]",
+          "description": "1–1000 Unicode scalar values, with at least one value outside Unicode White_Space. Invalid Unicode is rejected at the wire boundary."
+        }
+      }
+    },
+    "focus_start": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "duration_seconds",
+        "cue_offsets_seconds"
+      ],
+      "properties": {
+        "duration_seconds": {
+          "type": "integer",
+          "minimum": 1,
+          "maximum": 86400
+        },
+        "cue_offsets_seconds": {
+          "type": "array",
+          "maxItems": 16,
+          "uniqueItems": true,
+          "items": {
+            "type": "integer",
+            "minimum": 1,
+            "maximum": 86400
+          }
+        }
+      }
+    }
+  }
+}
