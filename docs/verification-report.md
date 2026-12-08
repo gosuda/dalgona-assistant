@@ -1,8 +1,8 @@
 # Publication check report
 
-Date: 2026-12-09. Scope: the initial specification publication and its local
-checking tools. GitHub Actions results, when available, identify the published
-commit separately.
+Date: 2026-12-09. Scope: the initial specification publication, its local
+checking tools and the separately recorded human augmentation update below.
+GitHub Actions results identify the published commit separately.
 
 ## Executed checks
 
@@ -23,7 +23,8 @@ formats explicitly. Unicode title examples use the exact declared whitespace set
 
 The two schema-valid/domain-invalid examples are intentionally **not executed as
 domain tests**. They document why structural validity does not establish semantic
-acceptance. All 116 application acceptance cases remain `not-run`.
+acceptance. At initial publication, all 116 application acceptance cases remained
+`not-run`.
 
 ## Corrections found during review
 
@@ -45,6 +46,20 @@ real-device delivery, rendered accessibility, plugin isolation or clinical
 effectiveness was tested. External URL availability is not part of the hermetic
 document checker. The primary sources explicitly listed as inspected in the
 source audit were checked separately.
+
+## Human augmentation update
+
+The [governing philosophy](../PHILOSOPHY.md) is now linked to two additional
+product requirements and five additional acceptance cases. Existing evaluation
+and design requirements also cover requested involvement, control and ongoing
+support. This changes the specification, not an implemented assistant.
+
+The document checker passed with 25 Markdown files, 170 requirements, 121 mapped
+acceptance cases and the existing 22 structural fixtures. Ruff lint and format
+checks passed. Pyright reported zero errors and zero warnings. All 121 runtime
+cases remain `not-run`; no skill-preservation or capability-improvement outcome
+has been measured. Remote checks identify the update's published commit in the
+repository Actions history.
 
 ## Publication CI
 

@@ -1011,7 +1011,8 @@
       "id": "PROD-008",
       "source": "docs/spec/product.md",
       "acceptance_cases": [
-        "PROD-A07"
+        "PROD-A07",
+        "PROD-A11"
       ],
       "runtime_status": "not-run"
     },
@@ -1019,7 +1020,8 @@
       "id": "PROD-009",
       "source": "docs/spec/product.md",
       "acceptance_cases": [
-        "PROD-A08"
+        "PROD-A08",
+        "PROD-A11"
       ],
       "runtime_status": "not-run"
     },
@@ -1036,7 +1038,8 @@
       "id": "PROD-011",
       "source": "docs/spec/product.md",
       "acceptance_cases": [
-        "PROD-A09"
+        "PROD-A09",
+        "PROD-A12"
       ],
       "runtime_status": "not-run"
     },
@@ -1045,7 +1048,8 @@
       "source": "docs/spec/product.md",
       "acceptance_cases": [
         "PROD-A03",
-        "PROD-A09"
+        "PROD-A09",
+        "UX-A13"
       ],
       "runtime_status": "not-run"
     },
@@ -1061,7 +1065,8 @@
       "id": "PROD-014",
       "source": "docs/spec/product.md",
       "acceptance_cases": [
-        "PROD-A01"
+        "PROD-A01",
+        "PROD-A13"
       ],
       "runtime_status": "not-run"
     },
@@ -1070,7 +1075,8 @@
       "source": "docs/spec/product.md",
       "acceptance_cases": [
         "PROD-A05",
-        "PROD-A10"
+        "PROD-A10",
+        "PROD-A14"
       ],
       "runtime_status": "not-run"
     },
@@ -1078,7 +1084,29 @@
       "id": "PROD-016",
       "source": "docs/spec/product.md",
       "acceptance_cases": [
-        "PROD-A10"
+        "PROD-A10",
+        "PROD-A14"
+      ],
+      "runtime_status": "not-run"
+    },
+    {
+      "id": "PROD-017",
+      "source": "docs/spec/product.md",
+      "acceptance_cases": [
+        "PROD-A11",
+        "PROD-A12",
+        "PROD-A14"
+      ],
+      "runtime_status": "not-run"
+    },
+    {
+      "id": "PROD-018",
+      "source": "docs/spec/product.md",
+      "acceptance_cases": [
+        "PROD-A12",
+        "PROD-A13",
+        "PROD-A14",
+        "UX-A13"
       ],
       "runtime_status": "not-run"
     },
@@ -1286,7 +1314,8 @@
       "id": "UX-005",
       "source": "docs/spec/design.md",
       "acceptance_cases": [
-        "UX-A04"
+        "UX-A04",
+        "UX-A13"
       ],
       "runtime_status": "not-run"
     },
@@ -1310,7 +1339,8 @@
       "id": "UX-008",
       "source": "docs/spec/design.md",
       "acceptance_cases": [
-        "UX-A06"
+        "UX-A06",
+        "UX-A13"
       ],
       "runtime_status": "not-run"
     },
@@ -2006,6 +2036,34 @@
       "runtime_status": "not-run"
     },
     {
+      "id": "PROD-A11",
+      "source": "docs/spec/product.md",
+      "scenario": "Reject a proposed priority and then request another replan in the same scope",
+      "expected_result": "The accepted correction remains; inferred preferences do not restore the rejected priority",
+      "runtime_status": "not-run"
+    },
+    {
+      "id": "PROD-A12",
+      "source": "docs/spec/product.md",
+      "scenario": "Keep accepted reminders and a delegated routine after weeks of successful use; decline practice",
+      "expected_result": "Support continues under its declared policy without a competence test, penalty or new generic approvals",
+      "runtime_status": "not-run"
+    },
+    {
+      "id": "PROD-A13",
+      "source": "docs/spec/product.md",
+      "scenario": "Request one hint, then explicitly request a complete draft",
+      "expected_result": "The first response preserves the requested learning role; the second produces an editable draft without changing execution grants",
+      "runtime_status": "not-run"
+    },
+    {
+      "id": "PROD-A14",
+      "source": "docs/spec/product.md",
+      "scenario": "A pilot completes tasks faster but participants report that corrections are ignored and required hints are replaced with full solutions",
+      "expected_result": "Investigate the regression, block the violating feature and preserve accepted support; do not report speed or usage as proof of augmentation",
+      "runtime_status": "not-run"
+    },
+    {
       "id": "PRV-A01",
       "source": "docs/spec/privacy.md",
       "scenario": "Inspect stores after a task is missed and a focus cue ignored",
@@ -2192,6 +2250,13 @@
       "source": "docs/spec/design.md",
       "scenario": "A participant declines personal questions and grounding",
       "expected_result": "Useful task/calendar testing still proceeds",
+      "runtime_status": "not-run"
+    },
+    {
+      "id": "UX-A13",
+      "source": "docs/spec/design.md",
+      "scenario": "Inspect a plan's available basis, close guidance, then correct an accepted artifact while inference is unavailable",
+      "expected_result": "Input and work position remain; direct editing works without a lesson or extra generic approval, and unavailable explanations are not fabricated",
       "runtime_status": "not-run"
     }
   ]

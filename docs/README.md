@@ -5,6 +5,10 @@ Application implementation and runtime acceptance evidence remain pending.
 
 ## Authority and reading order
 
+The [governing philosophy](../PHILOSOPHY.md) defines human augmentation as the
+product's purpose. Its enforceable behavior and evidence limits are stated in
+the product and design contracts below.
+
 `spec/` contains normative behavior. A bold requirement identifier defines one
 requirement; code-form identifiers are references. A requirement's owner,
 preconditions, outcomes and acceptance cases govern implementation. Decisions
@@ -45,7 +49,7 @@ The [command schema](../spec/command.schema.json) and its
 task creation/completion and focus start/stop. The protocol documents additional
 operations; they are not falsely presented as schema-covered. The
 [requirement register](../spec/requirements.json) maps every defined requirement
-to a proposed acceptance case and gate.
+to proposed acceptance cases. The roadmap defines the release gates.
 
 Specification validation can pass while every runtime acceptance case remains
 pending. Runtime evidence must identify the implementation revision, platform,

@@ -27,6 +27,11 @@ C1 can advance while R0 is developed. Dalgona-assisted work waits for R0.
 Research and drafting are independent of the task/calendar replacement gate.
 X1 is not on the first useful release's critical path.
 
+Human augmentation applies across these packages through `PROD-016`,
+`PROD-017` and `PROD-018`. P0 covers assistance choices and correction paths;
+later gates must exercise the behavior of the features they introduce. More
+automation does not waive those requirements or authorize withdrawing support.
+
 ## Release gates
 
 | Gate | Required packages | Allowed claim |
