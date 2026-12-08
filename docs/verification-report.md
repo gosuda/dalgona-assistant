@@ -46,5 +46,17 @@ effectiveness was tested. External URL availability is not part of the hermetic
 document checker. The primary sources explicitly listed as inspected in the
 source audit were checked separately.
 
-The CI workflow uses a read-only repository token and pinned action commits. Its
-presence is configuration, not evidence of a completed GitHub Actions run.
+## Publication CI
+
+The [initial PR run](https://github.com/gosuda/dalgona-assistant/actions/runs/48184620880)
+failed during checkout before specification checks began. The repository uses
+SHA-256 Git objects. Checkout now pins a
+[SHA-256-aware v6 commit](https://github.com/actions/checkout/tree/d23441a48e516b6c34aea4fa41551a30e30af803)
+and selects the triggering PR head or push commit explicitly. A separate step
+asserts that the checked-out revision equals that commit before tools run.
+
+PR runs validate the proposed head; a push to `main` validates the merged tree.
+The workflow retains a read-only token and does not persist credentials.
+Completed remote results are recorded in the
+[PR checks](https://github.com/gosuda/dalgona-assistant/pull/1/checks) and repository
+Actions history. Workflow configuration alone is not evidence of a passing run.
