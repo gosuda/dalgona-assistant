@@ -7,6 +7,8 @@ contain an implemented assistant or evidence of clinical efficacy.
 ## Work rules
 
 - Read `README.md` and `docs/README.md` before changing a contract.
+- Apply `PHILOSOPHY.md`: expand human agency and capability, honor the requested
+  involvement, and preserve chosen assistance without compulsory practice.
 - Treat `docs/spec/` as normative. Decisions explain why; sources record evidence.
 - Keep requirements explicit, uniquely identified and linked to acceptance cases.
 - State aggregate ownership, preconditions, postconditions and failure outcomes.

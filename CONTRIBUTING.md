@@ -4,6 +4,11 @@ Read [AGENTS.md](AGENTS.md), the [specification index](docs/README.md), and the
 affected contracts before making a change. Start from the concrete failure or
 missing behavior. Keep each pull request focused on one behavior or invariant.
 
+Changes to assistance, learning or delegation must apply the
+[human augmentation principle](PHILOSOPHY.md). Explain which user-chosen
+capability the change serves and how the person can redirect its result.
+Preserve chosen support; do not add compulsory practice or generic approvals.
+
 ## Specification changes
 
 Define a normative requirement once, using its document's prefix and three

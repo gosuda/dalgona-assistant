@@ -69,6 +69,12 @@ direct stop control. On a wide display, output may sit beside the conversation;
 on a narrow display, the conversation/output switch must preserve each position.
 Sources, assumptions, unresolved questions, and proposed actions must be adjacent
 to the output rather than buried in tool transcripts.
+On request, provide a concise, checkable explanation of a recommendation using
+its available inputs and constraints; do not invent an unavailable basis. Let
+the user change their requested involvement as defined by `PROD-018`. Reading an
+explanation or completing practice must not be required to use direct editing
+or an already authorized action. Closing guidance must preserve accepted work
+and return to the same task without changing grants.
 
 ## Quiet, support, and private context
 
@@ -164,6 +170,7 @@ These cases remain pending until an implemented client is tested.
 | UX-A10 | `UX-012` | Navigate to remote content | Native notification and local-cache bridge operations are unavailable to it |
 | UX-A11 | `UX-013`, `UX-014` | Test actual sensory and accessibility behavior | Contrast, focus, reflow, Korean composition, and no automatic motion/audio satisfy the declared checks |
 | UX-A12 | `UX-016` | A participant declines personal questions and grounding | Useful task/calendar testing still proceeds |
+| UX-A13 | `UX-005`, `UX-008`, `PROD-012`, `PROD-018` | Inspect a plan's available basis, close guidance, then correct an accepted artifact while inference is unavailable | Input and work position remain; direct editing works without a lesson or extra generic approval, and unavailable explanations are not fabricated |
 
 ## Evidence boundary
 

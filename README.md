@@ -9,6 +9,17 @@ The application, runtime policy extension, mobile clients and support content
 are not implemented here. A requirement is a contract to satisfy, not evidence
 that a feature already works.
 
+## Philosophy
+
+**AI should strengthen human agency and capability.** Agenda helps people pursue
+their own purposes while preserving their authority over goals and assistance.
+It must not be designed to erode human judgment or manufacture dependence.
+
+Learning support is voluntary. Delegating work and keeping long-term assistive
+support are valid choices. The product must remain open to correction and offer
+a usable exit with the person's work. Read the [governing philosophy](PHILOSOPHY.md)
+and its concrete requirements in the [product contract](docs/spec/product.md).
+
 ## Product
 
 - Own everyday tasks, native calendars, goals and private work blocks.

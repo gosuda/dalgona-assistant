@@ -12,6 +12,8 @@ Related contracts: [architecture](architecture.md), [domain](domain.md),
 [calendar](calendar.md), [notifications](notifications.md), [design](design.md),
 [Mindful](mindful.md), and [privacy](privacy.md). The
 [human scheduling decision](../decisions/human-scheduling.md) records the reasons.
+The [governing philosophy](../../PHILOSOPHY.md) establishes human augmentation
+as the product's purpose, with behavior defined by this contract.
 
 ## Purpose and audience
 
@@ -118,6 +120,29 @@ artifact, visible unresolved questions, and an optional chosen next action.
 Unavailable evidence must remain unavailable rather than become an invented
 citation. The user must be able to stop at the artifact without creating a task.
 
+## Human augmentation
+
+**PROD-017** The user must retain authority over their goals, definition of
+enough and extent of assistance. Agenda must respect a correction or rejected
+priority within its stated scope and must not restore it from an inferred
+preference without a new user instruction. Accepted support must remain
+available under its declared policy; apparent success or inferred competence
+must not silently taper it or require justification to keep it. Chosen
+long-term assistance and bounded delegation are valid outcomes. This principle
+must not add generic approvals inside an existing grant or enlarge that grant.
+Declared expiry, revocation and delivery limits still apply; unavailable
+assistance must be reported rather than reframed as a training exercise.
+
+**PROD-018** Agenda must honor the user's requested involvement in a task.
+Requests for hints, critique, guided practice and a finished artifact are
+distinct instructions. It must not provide a complete solution in place of a
+requested hint or withhold delegated work to impose practice. The user must be
+able to change that instruction without a quiz, penalty or permanent competence
+label. When requested, Agenda must supply a checkable explanation or reusable
+strategy within its declared capabilities, or state why it cannot. The basis,
+assumptions and uncertainty must be explicit. Learning support must remain
+optional, interruptible and separate from execution authority.
+
 ## Claims and evaluation
 
 **PROD-015** Release claims must name the supported workflows and providers and
@@ -128,10 +153,20 @@ accessibility, device-delivery, or clinical validation.
 
 **PROD-016** Evaluation must prioritize user-reported effort, unwanted
 interruption, correction burden, resumption, migration fidelity, and useful
-operation without inference. It must not optimize time in the app, raw task
-count, streaks, focus minutes, or grounding completion. Formative research must
-not require diagnosis disclosure or trauma narratives. A small usability cohort
-must not be presented as an efficacy study.
+operation without inference. It must also assess whether users can pursue their
+chosen goals, understand consequential results when they want to, correct the
+assistant and change assistance depth without unwanted supervisory work. It
+must not optimize dependence, time in the app, raw task count, streaks, focus
+minutes, or grounding completion. Fewer reminders, less AI use and unaided
+performance must not be universal success criteria. Skill-development evaluation
+must be voluntary, concern a user-chosen skill and state its assistance
+conditions, observation period and limits. Usage alone must not be treated as
+evidence of improved or degraded capability. Credible reports of capability or
+control regression must be investigated; an unresolved violation of `PROD-017`
+or `PROD-018` blocks the affected feature's release gate while accepted support
+remains available. Formative research must not require diagnosis disclosure or
+trauma narratives. A small usability cohort must not be presented as an efficacy
+study.
 
 ## Preconditions and outcomes
 
@@ -141,6 +176,7 @@ must not be presented as an efficacy study.
 | Replan | Current source revisions, explicit scope, applicable authority, bounded horizon | Reviewable delta with conflicts and unplaced work | Preserve accepted state on stale input, denied authority, or unavailable source |
 | Move an event | Source and actor rights permit the specific operation | Native acceptance or an explicit pending provider operation | Never label a pending or rejected remote write confirmed |
 | Start a routine | Installed workflow, current grants, finite budget, output destination | Bounded run and an inspectable outcome | Stop or report failure without extending grants or generating extra nudges |
+| Change involvement | User requests a different kind or amount of help | Apply the requested involvement within existing authority; preserve accepted work | Explain unavailable assistance; do not substitute compulsory practice or silently change goals |
 | Claim replacement | Published compatibility matrix and passing runtime evidence | User can complete the declared workflows in Agenda | Keep the release labeled a pilot when a required workflow needs another app to repair it |
 
 ## Acceptance examples
@@ -159,6 +195,10 @@ These are proposed acceptance cases, not executed tests.
 | PROD-A08 | `PROD-009`, `PROD-010` | Reduce availability and request a smaller plan | Deadlines and protected time remain; unplaced work is named |
 | PROD-A09 | `PROD-011`, `PROD-012` | A model provider fails during a routine | The failure is visible; reminders and native editing continue under their own policies |
 | PROD-A10 | `PROD-015`, `PROD-016` | Publish a pilot report | Pending checks, measured behavior, participant feedback, and untested efficacy are separate |
+| PROD-A11 | `PROD-008`, `PROD-009`, `PROD-017` | Reject a proposed priority and then request another replan in the same scope | The accepted correction remains; inferred preferences do not restore the rejected priority |
+| PROD-A12 | `PROD-011`, `PROD-017`, `PROD-018` | Keep accepted reminders and a delegated routine after weeks of successful use; decline practice | Support continues under its declared policy without a competence test, penalty or new generic approvals |
+| PROD-A13 | `PROD-014`, `PROD-018` | Request one hint, then explicitly request a complete draft | The first response preserves the requested learning role; the second produces an editable draft without changing execution grants |
+| PROD-A14 | `PROD-015`, `PROD-016`, `PROD-017`, `PROD-018` | A pilot completes tasks faster but participants report that corrections are ignored and required hints are replaced with full solutions | Investigate the regression, block the violating feature and preserve accepted support; do not report speed or usage as proof of augmentation |
 
 ## Evidence boundary
 

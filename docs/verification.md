@@ -32,6 +32,7 @@ of the owner state machine.
 | Dalgona | Restricted startup, implicit file input, forbidden RPC routes, policy persistence, fork/resume and sidecar mismatch | [Integration](spec/dalgona-integration.md) |
 | Plugins | Hostile compile/invoke/cache pressure, broker bypass, schema mismatch and mid-flight revocation | [Plugins](spec/plugins.md) |
 | Replacement | Migration, supported everyday editing, conflict recovery and intelligible departure export | [Product](spec/product.md) |
+| Human augmentation | Ignored corrections, unwanted answers during requested practice, automatic support withdrawal and supervisory burden | [Product](spec/product.md), [design](spec/design.md) |
 
 For a runtime case, record implementation revision, platform/device, relevant
 dependency versions, fixture or procedure, observed output, pass/fail result
@@ -55,6 +56,27 @@ correction burden; understanding of pending state; and success using the manual
 core. Continuing to focus, declining grounding, retiring a goal and reducing the
 day are valid outcomes. Do not optimize attention minutes, streaks or prompts
 opened as stand-alone success metrics.
+
+Apply the [human augmentation principle](../PHILOSOPHY.md) through `PROD-016`,
+`PROD-017` and `PROD-018`. Evaluate the ability to redirect assistance, retain
+chosen support and use accepted work outside the original conversation. Test
+both a request for limited learning help and a request for delegated work;
+neither should force the other. Record unwanted supervisory effort as a cost.
+
+Before an evaluation, state the user's chosen outcome, relevant baseline or
+comparison, assistance conditions and observation period. Keep accommodations
+available. Do not require an unaided control task or diagnosis disclosure as
+the price of support. A voluntary skill-development study needs an appropriate
+task and method; app usage, suggestion acceptance and task speed alone cannot
+establish capability preservation or growth. Report uncertainty and relevant
+changes in workload or available capacity without inventing a causal result.
+
+Investigate reported capability or control regressions before extending the
+affected behavior. Unresolved violations of the agency or requested-involvement
+contracts block that feature's release gate. Correct the feature while retaining
+accepted support. A passing specification checker cannot prove long-term human
+augmentation, and an aggregate usability gain cannot erase an identified
+contract violation.
 
 ## Current evidence
 
